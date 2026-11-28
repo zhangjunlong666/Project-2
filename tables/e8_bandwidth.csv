@@ -1,0 +1,4 @@
+﻿metric,mb,reps,best_s,gb_per_s
+read_bandwidth,116,10,0.0048,23.48
+read_bandwidth,512,5,0.0286,17.50
+read_bandwidth,1024,3,0.0561,17.81

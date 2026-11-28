@@ -1,0 +1,19 @@
+# 编译产物
+build/
+*.exe
+*.o
+*.obj
+
+# 模型权重（111 MiB，超过 GitHub 单文件限制，需按 README 说明自行放入 code/）
+code/modelq.bin
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器/系统临时文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp

@@ -1,0 +1,14 @@
+* text=auto
+
+# 批处理脚本必须保持 CRLF，否则 cmd.exe 无法正确解析
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 源码与数据统一用 LF，方便跨平台查看与 diff
+*.c text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.txt text eol=lf

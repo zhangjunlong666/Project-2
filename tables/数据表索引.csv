@@ -1,0 +1,13 @@
+文件,内容说明,对应报告位置
+e0_core_sweep.csv,逐逻辑核的单线程吞吐（22 个逻辑核各 3 次）,4.1 节测量方法
+e1_throughput.csv,贪心解码基础吞吐的 5 次重复明细,表 5 / 4.2 节
+e1b_sampling_samples.csv,5 组采样设置下的生成文本,表 2 / 3.1 节
+e2_latency_vs_pos.csv,1020 次解码的单 token 延迟（按位置）,图 1 / 4.3 节
+e2b_module_breakdown.csv,六个模块的累计耗时与占比,图 2、表 6 / 4.4 节
+e3_ttft.csv,5 种 prompt 长度的首 token 延迟与每 token 耗时,图 3、表 7 / 4.5 节
+e4_sampling.csv,12 组采样参数下的吞吐、延迟与用词多样性,表 8 / 4.6 节
+e5_build_flags.csv,四种编译选项的吞吐与加速比,图 4、表 9 / 4.7 节
+e6_quant_verify.csv,激活量化误差与矩阵乘一致性校验,表 3 / 3.2 节
+e7_audit.txt,权重映射/偏移/对齐与内存分解的审计输出,表 10 / 2.3、4.8 节
+e8_bandwidth.csv,单线程流式读带宽（116 MB / 512 MB / 1 GB）,表 11 / 4.9 节
+summary.json,上述实验的汇总（供绘图与报告生成使用）,全篇

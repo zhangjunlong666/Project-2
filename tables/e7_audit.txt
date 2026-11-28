@@ -1,0 +1,16 @@
+AUDIT,config,dim=768,hidden_dim=2048,n_layers=12,n_heads=12,n_kv_heads=12,head_size=64,kv_dim=768,vocab_size=32000,seq_len=1024,group_size=64
+AUDIT,file,bytes=116432128,header_bytes=256,mmap_align64=0
+AUDIT,tensor,wq,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=26188800,q_align64=0,s_align64=0
+AUDIT,tensor,wk,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=33709056,q_align64=0,s_align64=0
+AUDIT,tensor,wv,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=41229312,q_align64=0,s_align64=0
+AUDIT,tensor,wo,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=48749568,q_align64=0,s_align64=0
+AUDIT,tensor,w1,elems=18874368,q_bytes=18874368,s_bytes=1179648,file_off=56269824,q_align64=0,s_align64=0
+AUDIT,tensor,w2,elems=18874368,q_bytes=18874368,s_bytes=1179648,file_off=76323840,q_align64=0,s_align64=0
+AUDIT,tensor,w3,elems=18874368,q_bytes=18874368,s_bytes=1179648,file_off=96377856,q_align64=0,s_align64=0
+AUDIT,tensor,tok_emb,elems=24576000,q_bytes=24576000,s_bytes=1536000,file_off=76800,q_align64=0,s_align64=0
+AUDIT,tensor,rmsnorm_fp32,bytes=76800,ptr_align64=0
+AUDIT,weights_mapped_bytes=116431872,weights_mapped_mb=111.04
+AUDIT,kv_cache,layers=12,seq_len=1024,kv_dim=768,bytes=75497472,mb=72.00
+AUDIT,dequant_token_embedding,bytes=98304000,mb=93.75
+AUDIT,activation_buffers_upper_bound,bytes=211888
+AUDIT,runtime_heap_bytes=174013360,runtime_heap_mb=165.95

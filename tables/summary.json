@@ -1,0 +1,4455 @@
+{
+ "e1": {
+  "tok_s_median": 74.96,
+  "tok_s_min": 74.49,
+  "tok_s_max": 76.43,
+  "reps": [
+   74.49298,
+   75.853852,
+   76.430572,
+   74.960754,
+   74.638531
+  ],
+  "steps": 192,
+  "ms_per_token": 13.34
+ },
+ "e1_samples": [
+  {
+   "setting": "greedy",
+   "tok_s": 78.86,
+   "generated": 116,
+   "text": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, red apple on a tree. She wanted to eat it, but it was too high up. Lily asked her friend, a little bird, \"Can you help me get the apple?\" The bird said, \"Sure, I can fly up and get it for you.\" The bird flew up to the apple and pecked it off the tree. Lily was so happy and took a big bite"
+  },
+  {
+   "setting": "temp0.8_topp0.9",
+   "tok_s": 71.09,
+   "generated": 116,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the woods. One day, he found a big log on the ground. He was so happy to find it because he loved to climb on logs. As Timmy was playing, he saw a little bird sitting on a branch. The bird looked sad and Timmy asked, \"Why are you sad?\" The bird replied, \"I lost my nest and I don't know where to go.\" Timmy said, \"Don't worry, I'll help you find a"
+  },
+  {
+   "setting": "temp0.8_topk40",
+   "tok_s": 68.87,
+   "generated": 116,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the woods. One day, he found a big log on the ground. He was so happy to find it because he loved to climb on logs. As Timmy was playing, he saw a little bird sitting on a branch. The bird looked sad and Timmy asked, \"Why are you sad?\" The bird replied, \"I lost my nest and I don't know where to go.\" Timmy said, \"Don't worry, I'll help you find a"
+  },
+  {
+   "setting": "temp0.8_topk40_topp0.9",
+   "tok_s": 71.26,
+   "generated": 116,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the woods. One day, he found a big log on the ground. He was so happy to find it because he loved to climb on logs. As Timmy was playing, he saw a little bird sitting on a branch. The bird looked sad and Timmy asked, \"Why are you sad?\" The bird replied, \"I lost my nest and I don't know where to go.\" Timmy said, \"Don't worry, I'll help you find a"
+  },
+  {
+   "setting": "temp1.2_topk0_topp0.95",
+   "tok_s": 71.47,
+   "generated": 116,
+   "text": "Once upon a time, there was a fat seal named Sam. Sam lived near the sea and loved to make things. One day, Sam found a big, pretty shell. He was very happy. Sam showed the shell to his friend, a fish named Sam. \"Look at my new shell,\" said Sam. \"I made it with my flippers!\" Sam and Sam played near the sea with the shell. They made a fun day. They swam, jumped, and laughed. At the end of the day, they said, \"We love making things together!\""
+  }
+ ],
+ "e2": {
+  "rows": [
+   {
+    "pos": 4,
+    "latency_ms": 12.2379
+   },
+   {
+    "pos": 5,
+    "latency_ms": 12.7193
+   },
+   {
+    "pos": 6,
+    "latency_ms": 13.268
+   },
+   {
+    "pos": 7,
+    "latency_ms": 12.8773
+   },
+   {
+    "pos": 8,
+    "latency_ms": 13.8545
+   },
+   {
+    "pos": 9,
+    "latency_ms": 13.7433
+   },
+   {
+    "pos": 10,
+    "latency_ms": 12.6703
+   },
+   {
+    "pos": 11,
+    "latency_ms": 13.2722
+   },
+   {
+    "pos": 12,
+    "latency_ms": 12.595
+   },
+   {
+    "pos": 13,
+    "latency_ms": 12.3851
+   },
+   {
+    "pos": 14,
+    "latency_ms": 12.9993
+   },
+   {
+    "pos": 15,
+    "latency_ms": 14.0017
+   },
+   {
+    "pos": 16,
+    "latency_ms": 13.238
+   },
+   {
+    "pos": 17,
+    "latency_ms": 11.768
+   },
+   {
+    "pos": 18,
+    "latency_ms": 12.4394
+   },
+   {
+    "pos": 19,
+    "latency_ms": 12.596
+   },
+   {
+    "pos": 20,
+    "latency_ms": 12.0979
+   },
+   {
+    "pos": 21,
+    "latency_ms": 12.0529
+   },
+   {
+    "pos": 22,
+    "latency_ms": 12.8253
+   },
+   {
+    "pos": 23,
+    "latency_ms": 12.2111
+   },
+   {
+    "pos": 24,
+    "latency_ms": 12.6061
+   },
+   {
+    "pos": 25,
+    "latency_ms": 12.4041
+   },
+   {
+    "pos": 26,
+    "latency_ms": 12.9438
+   },
+   {
+    "pos": 27,
+    "latency_ms": 13.336
+   },
+   {
+    "pos": 28,
+    "latency_ms": 13.0158
+   },
+   {
+    "pos": 29,
+    "latency_ms": 13.032
+   },
+   {
+    "pos": 30,
+    "latency_ms": 12.6412
+   },
+   {
+    "pos": 31,
+    "latency_ms": 12.698
+   },
+   {
+    "pos": 32,
+    "latency_ms": 13.1715
+   },
+   {
+    "pos": 33,
+    "latency_ms": 13.0835
+   },
+   {
+    "pos": 34,
+    "latency_ms": 12.5393
+   },
+   {
+    "pos": 35,
+    "latency_ms": 13.301
+   },
+   {
+    "pos": 36,
+    "latency_ms": 12.513
+   },
+   {
+    "pos": 37,
+    "latency_ms": 12.9452
+   },
+   {
+    "pos": 38,
+    "latency_ms": 12.317
+   },
+   {
+    "pos": 39,
+    "latency_ms": 12.3551
+   },
+   {
+    "pos": 40,
+    "latency_ms": 12.934
+   },
+   {
+    "pos": 41,
+    "latency_ms": 12.6094
+   },
+   {
+    "pos": 42,
+    "latency_ms": 12.5349
+   },
+   {
+    "pos": 43,
+    "latency_ms": 13.1901
+   },
+   {
+    "pos": 44,
+    "latency_ms": 13.1128
+   },
+   {
+    "pos": 45,
+    "latency_ms": 14.3269
+   },
+   {
+    "pos": 46,
+    "latency_ms": 12.54
+   },
+   {
+    "pos": 47,
+    "latency_ms": 12.4201
+   },
+   {
+    "pos": 48,
+    "latency_ms": 12.5978
+   },
+   {
+    "pos": 49,
+    "latency_ms": 12.3026
+   },
+   {
+    "pos": 50,
+    "latency_ms": 13.0451
+   },
+   {
+    "pos": 51,
+    "latency_ms": 12.2864
+   },
+   {
+    "pos": 52,
+    "latency_ms": 12.3255
+   },
+   {
+    "pos": 53,
+    "latency_ms": 12.7372
+   },
+   {
+    "pos": 54,
+    "latency_ms": 12.3285
+   },
+   {
+    "pos": 55,
+    "latency_ms": 12.6798
+   },
+   {
+    "pos": 56,
+    "latency_ms": 12.6669
+   },
+   {
+    "pos": 57,
+    "latency_ms": 13.2294
+   },
+   {
+    "pos": 58,
+    "latency_ms": 13.6208
+   },
+   {
+    "pos": 59,
+    "latency_ms": 13.219
+   },
+   {
+    "pos": 60,
+    "latency_ms": 12.8545
+   },
+   {
+    "pos": 61,
+    "latency_ms": 14.2914
+   },
+   {
+    "pos": 62,
+    "latency_ms": 15.1561
+   },
+   {
+    "pos": 63,
+    "latency_ms": 13.8446
+   },
+   {
+    "pos": 64,
+    "latency_ms": 13.2483
+   },
+   {
+    "pos": 65,
+    "latency_ms": 14.2788
+   },
+   {
+    "pos": 66,
+    "latency_ms": 13.304
+   },
+   {
+    "pos": 67,
+    "latency_ms": 14.1621
+   },
+   {
+    "pos": 68,
+    "latency_ms": 14.2539
+   },
+   {
+    "pos": 69,
+    "latency_ms": 13.6226
+   },
+   {
+    "pos": 70,
+    "latency_ms": 14.0276
+   },
+   {
+    "pos": 71,
+    "latency_ms": 13.6099
+   },
+   {
+    "pos": 72,
+    "latency_ms": 13.5011
+   },
+   {
+    "pos": 73,
+    "latency_ms": 13.8416
+   },
+   {
+    "pos": 74,
+    "latency_ms": 13.4101
+   },
+   {
+    "pos": 75,
+    "latency_ms": 13.772
+   },
+   {
+    "pos": 76,
+    "latency_ms": 13.3028
+   },
+   {
+    "pos": 77,
+    "latency_ms": 14.0983
+   },
+   {
+    "pos": 78,
+    "latency_ms": 13.2887
+   },
+   {
+    "pos": 79,
+    "latency_ms": 13.4832
+   },
+   {
+    "pos": 80,
+    "latency_ms": 14.1993
+   },
+   {
+    "pos": 81,
+    "latency_ms": 14.0202
+   },
+   {
+    "pos": 82,
+    "latency_ms": 14.5035
+   },
+   {
+    "pos": 83,
+    "latency_ms": 13.325
+   },
+   {
+    "pos": 84,
+    "latency_ms": 13.4407
+   },
+   {
+    "pos": 85,
+    "latency_ms": 14.3641
+   },
+   {
+    "pos": 86,
+    "latency_ms": 13.4953
+   },
+   {
+    "pos": 87,
+    "latency_ms": 14.0615
+   },
+   {
+    "pos": 88,
+    "latency_ms": 13.4788
+   },
+   {
+    "pos": 89,
+    "latency_ms": 13.988
+   },
+   {
+    "pos": 90,
+    "latency_ms": 13.43
+   },
+   {
+    "pos": 91,
+    "latency_ms": 13.7248
+   },
+   {
+    "pos": 92,
+    "latency_ms": 14.2413
+   },
+   {
+    "pos": 93,
+    "latency_ms": 13.7375
+   },
+   {
+    "pos": 94,
+    "latency_ms": 14.6987
+   },
+   {
+    "pos": 95,
+    "latency_ms": 14.1206
+   },
+   {
+    "pos": 96,
+    "latency_ms": 13.5591
+   },
+   {
+    "pos": 97,
+    "latency_ms": 13.6396
+   },
+   {
+    "pos": 98,
+    "latency_ms": 13.9415
+   },
+   {
+    "pos": 99,
+    "latency_ms": 14.2584
+   },
+   {
+    "pos": 100,
+    "latency_ms": 14.4066
+   },
+   {
+    "pos": 101,
+    "latency_ms": 15.2393
+   },
+   {
+    "pos": 102,
+    "latency_ms": 19.5133
+   },
+   {
+    "pos": 103,
+    "latency_ms": 21.6609
+   },
+   {
+    "pos": 104,
+    "latency_ms": 17.5753
+   },
+   {
+    "pos": 105,
+    "latency_ms": 17.8461
+   },
+   {
+    "pos": 106,
+    "latency_ms": 15.9253
+   },
+   {
+    "pos": 107,
+    "latency_ms": 17.0896
+   },
+   {
+    "pos": 108,
+    "latency_ms": 17.0936
+   },
+   {
+    "pos": 109,
+    "latency_ms": 17.3181
+   },
+   {
+    "pos": 110,
+    "latency_ms": 22.6887
+   },
+   {
+    "pos": 111,
+    "latency_ms": 14.6829
+   },
+   {
+    "pos": 112,
+    "latency_ms": 14.3031
+   },
+   {
+    "pos": 113,
+    "latency_ms": 14.0047
+   },
+   {
+    "pos": 114,
+    "latency_ms": 14.1979
+   },
+   {
+    "pos": 115,
+    "latency_ms": 14.9609
+   },
+   {
+    "pos": 116,
+    "latency_ms": 14.177
+   },
+   {
+    "pos": 117,
+    "latency_ms": 14.1968
+   },
+   {
+    "pos": 118,
+    "latency_ms": 14.2171
+   },
+   {
+    "pos": 119,
+    "latency_ms": 15.4225
+   },
+   {
+    "pos": 120,
+    "latency_ms": 14.2536
+   },
+   {
+    "pos": 121,
+    "latency_ms": 14.0277
+   },
+   {
+    "pos": 122,
+    "latency_ms": 14.4166
+   },
+   {
+    "pos": 123,
+    "latency_ms": 14.452
+   },
+   {
+    "pos": 124,
+    "latency_ms": 14.9207
+   },
+   {
+    "pos": 125,
+    "latency_ms": 14.9604
+   },
+   {
+    "pos": 126,
+    "latency_ms": 15.8726
+   },
+   {
+    "pos": 127,
+    "latency_ms": 16.1655
+   },
+   {
+    "pos": 128,
+    "latency_ms": 17.6353
+   },
+   {
+    "pos": 129,
+    "latency_ms": 16.7112
+   },
+   {
+    "pos": 130,
+    "latency_ms": 18.4489
+   },
+   {
+    "pos": 131,
+    "latency_ms": 16.4974
+   },
+   {
+    "pos": 132,
+    "latency_ms": 16.2668
+   },
+   {
+    "pos": 133,
+    "latency_ms": 15.6679
+   },
+   {
+    "pos": 134,
+    "latency_ms": 19.6192
+   },
+   {
+    "pos": 135,
+    "latency_ms": 16.6496
+   },
+   {
+    "pos": 136,
+    "latency_ms": 16.7994
+   },
+   {
+    "pos": 137,
+    "latency_ms": 17.0167
+   },
+   {
+    "pos": 138,
+    "latency_ms": 18.0024
+   },
+   {
+    "pos": 139,
+    "latency_ms": 24.0519
+   },
+   {
+    "pos": 140,
+    "latency_ms": 22.6901
+   },
+   {
+    "pos": 141,
+    "latency_ms": 16.8462
+   },
+   {
+    "pos": 142,
+    "latency_ms": 14.7065
+   },
+   {
+    "pos": 143,
+    "latency_ms": 18.3784
+   },
+   {
+    "pos": 144,
+    "latency_ms": 17.5151
+   },
+   {
+    "pos": 145,
+    "latency_ms": 21.7546
+   },
+   {
+    "pos": 146,
+    "latency_ms": 17.8092
+   },
+   {
+    "pos": 147,
+    "latency_ms": 14.5376
+   },
+   {
+    "pos": 148,
+    "latency_ms": 14.1904
+   },
+   {
+    "pos": 149,
+    "latency_ms": 14.6154
+   },
+   {
+    "pos": 150,
+    "latency_ms": 14.3455
+   },
+   {
+    "pos": 151,
+    "latency_ms": 15.33
+   },
+   {
+    "pos": 152,
+    "latency_ms": 14.9386
+   },
+   {
+    "pos": 153,
+    "latency_ms": 16.3658
+   },
+   {
+    "pos": 154,
+    "latency_ms": 15.3484
+   },
+   {
+    "pos": 155,
+    "latency_ms": 15.8134
+   },
+   {
+    "pos": 156,
+    "latency_ms": 15.1822
+   },
+   {
+    "pos": 157,
+    "latency_ms": 14.9233
+   },
+   {
+    "pos": 158,
+    "latency_ms": 15.3456
+   },
+   {
+    "pos": 159,
+    "latency_ms": 14.9583
+   },
+   {
+    "pos": 160,
+    "latency_ms": 15.4647
+   },
+   {
+    "pos": 161,
+    "latency_ms": 14.8906
+   },
+   {
+    "pos": 162,
+    "latency_ms": 15.7887
+   },
+   {
+    "pos": 163,
+    "latency_ms": 15.0656
+   },
+   {
+    "pos": 164,
+    "latency_ms": 14.9257
+   },
+   {
+    "pos": 165,
+    "latency_ms": 14.9752
+   },
+   {
+    "pos": 166,
+    "latency_ms": 15.3745
+   },
+   {
+    "pos": 167,
+    "latency_ms": 15.0329
+   },
+   {
+    "pos": 168,
+    "latency_ms": 15.005
+   },
+   {
+    "pos": 169,
+    "latency_ms": 15.1064
+   },
+   {
+    "pos": 170,
+    "latency_ms": 14.8982
+   },
+   {
+    "pos": 171,
+    "latency_ms": 15.0944
+   },
+   {
+    "pos": 172,
+    "latency_ms": 14.827
+   },
+   {
+    "pos": 173,
+    "latency_ms": 15.3978
+   },
+   {
+    "pos": 174,
+    "latency_ms": 14.9652
+   },
+   {
+    "pos": 175,
+    "latency_ms": 15.5726
+   },
+   {
+    "pos": 176,
+    "latency_ms": 14.8111
+   },
+   {
+    "pos": 177,
+    "latency_ms": 15.4663
+   },
+   {
+    "pos": 178,
+    "latency_ms": 14.8358
+   },
+   {
+    "pos": 179,
+    "latency_ms": 14.8277
+   },
+   {
+    "pos": 180,
+    "latency_ms": 15.0424
+   },
+   {
+    "pos": 181,
+    "latency_ms": 14.8421
+   },
+   {
+    "pos": 182,
+    "latency_ms": 15.4341
+   },
+   {
+    "pos": 183,
+    "latency_ms": 14.7436
+   },
+   {
+    "pos": 184,
+    "latency_ms": 15.2104
+   },
+   {
+    "pos": 185,
+    "latency_ms": 14.8892
+   },
+   {
+    "pos": 186,
+    "latency_ms": 15.0816
+   },
+   {
+    "pos": 187,
+    "latency_ms": 15.5956
+   },
+   {
+    "pos": 188,
+    "latency_ms": 15.0126
+   },
+   {
+    "pos": 189,
+    "latency_ms": 16.6128
+   },
+   {
+    "pos": 190,
+    "latency_ms": 16.5041
+   },
+   {
+    "pos": 191,
+    "latency_ms": 16.5068
+   },
+   {
+    "pos": 192,
+    "latency_ms": 16.5823
+   },
+   {
+    "pos": 193,
+    "latency_ms": 16.1921
+   },
+   {
+    "pos": 194,
+    "latency_ms": 16.3929
+   },
+   {
+    "pos": 195,
+    "latency_ms": 16.4308
+   },
+   {
+    "pos": 196,
+    "latency_ms": 16.0664
+   },
+   {
+    "pos": 197,
+    "latency_ms": 17.3392
+   },
+   {
+    "pos": 198,
+    "latency_ms": 18.1508
+   },
+   {
+    "pos": 199,
+    "latency_ms": 17.036
+   },
+   {
+    "pos": 200,
+    "latency_ms": 16.3664
+   },
+   {
+    "pos": 201,
+    "latency_ms": 20.1188
+   },
+   {
+    "pos": 202,
+    "latency_ms": 22.0855
+   },
+   {
+    "pos": 203,
+    "latency_ms": 16.0587
+   },
+   {
+    "pos": 204,
+    "latency_ms": 15.2563
+   },
+   {
+    "pos": 205,
+    "latency_ms": 15.0435
+   },
+   {
+    "pos": 206,
+    "latency_ms": 15.2215
+   },
+   {
+    "pos": 207,
+    "latency_ms": 16.4456
+   },
+   {
+    "pos": 208,
+    "latency_ms": 17.8581
+   },
+   {
+    "pos": 209,
+    "latency_ms": 16.4242
+   },
+   {
+    "pos": 210,
+    "latency_ms": 16.5841
+   },
+   {
+    "pos": 211,
+    "latency_ms": 16.8208
+   },
+   {
+    "pos": 212,
+    "latency_ms": 16.4831
+   },
+   {
+    "pos": 213,
+    "latency_ms": 16.9927
+   },
+   {
+    "pos": 214,
+    "latency_ms": 16.4895
+   },
+   {
+    "pos": 215,
+    "latency_ms": 17.6453
+   },
+   {
+    "pos": 216,
+    "latency_ms": 17.8655
+   },
+   {
+    "pos": 217,
+    "latency_ms": 18.5092
+   },
+   {
+    "pos": 218,
+    "latency_ms": 17.8766
+   },
+   {
+    "pos": 219,
+    "latency_ms": 16.0879
+   },
+   {
+    "pos": 220,
+    "latency_ms": 16.286
+   },
+   {
+    "pos": 221,
+    "latency_ms": 16.0892
+   },
+   {
+    "pos": 222,
+    "latency_ms": 16.3652
+   },
+   {
+    "pos": 223,
+    "latency_ms": 15.6193
+   },
+   {
+    "pos": 224,
+    "latency_ms": 16.6872
+   },
+   {
+    "pos": 225,
+    "latency_ms": 15.4875
+   },
+   {
+    "pos": 226,
+    "latency_ms": 15.2284
+   },
+   {
+    "pos": 227,
+    "latency_ms": 16.2419
+   },
+   {
+    "pos": 228,
+    "latency_ms": 15.9262
+   },
+   {
+    "pos": 229,
+    "latency_ms": 23.8028
+   },
+   {
+    "pos": 230,
+    "latency_ms": 19.0817
+   },
+   {
+    "pos": 231,
+    "latency_ms": 17.8182
+   },
+   {
+    "pos": 232,
+    "latency_ms": 16.9318
+   },
+   {
+    "pos": 233,
+    "latency_ms": 16.6442
+   },
+   {
+    "pos": 234,
+    "latency_ms": 17.1887
+   },
+   {
+    "pos": 235,
+    "latency_ms": 16.8559
+   },
+   {
+    "pos": 236,
+    "latency_ms": 17.4164
+   },
+   {
+    "pos": 237,
+    "latency_ms": 16.731
+   },
+   {
+    "pos": 238,
+    "latency_ms": 17.1213
+   },
+   {
+    "pos": 239,
+    "latency_ms": 17.2172
+   },
+   {
+    "pos": 240,
+    "latency_ms": 17.3386
+   },
+   {
+    "pos": 241,
+    "latency_ms": 16.6891
+   },
+   {
+    "pos": 242,
+    "latency_ms": 18.5928
+   },
+   {
+    "pos": 243,
+    "latency_ms": 15.6443
+   },
+   {
+    "pos": 244,
+    "latency_ms": 16.959
+   },
+   {
+    "pos": 245,
+    "latency_ms": 15.7389
+   },
+   {
+    "pos": 246,
+    "latency_ms": 15.556
+   },
+   {
+    "pos": 247,
+    "latency_ms": 15.8586
+   },
+   {
+    "pos": 248,
+    "latency_ms": 15.3915
+   },
+   {
+    "pos": 249,
+    "latency_ms": 15.275
+   },
+   {
+    "pos": 250,
+    "latency_ms": 16.4401
+   },
+   {
+    "pos": 251,
+    "latency_ms": 15.6838
+   },
+   {
+    "pos": 252,
+    "latency_ms": 15.8206
+   },
+   {
+    "pos": 253,
+    "latency_ms": 15.6483
+   },
+   {
+    "pos": 254,
+    "latency_ms": 15.9967
+   },
+   {
+    "pos": 255,
+    "latency_ms": 15.6894
+   },
+   {
+    "pos": 256,
+    "latency_ms": 16.1848
+   },
+   {
+    "pos": 257,
+    "latency_ms": 15.7683
+   },
+   {
+    "pos": 258,
+    "latency_ms": 16.1329
+   },
+   {
+    "pos": 259,
+    "latency_ms": 16.1365
+   },
+   {
+    "pos": 260,
+    "latency_ms": 16.2413
+   },
+   {
+    "pos": 261,
+    "latency_ms": 15.8711
+   },
+   {
+    "pos": 262,
+    "latency_ms": 16.5462
+   },
+   {
+    "pos": 263,
+    "latency_ms": 17.358
+   },
+   {
+    "pos": 264,
+    "latency_ms": 18.1169
+   },
+   {
+    "pos": 265,
+    "latency_ms": 17.4861
+   },
+   {
+    "pos": 266,
+    "latency_ms": 17.0115
+   },
+   {
+    "pos": 267,
+    "latency_ms": 16.9267
+   },
+   {
+    "pos": 268,
+    "latency_ms": 16.0707
+   },
+   {
+    "pos": 269,
+    "latency_ms": 16.8717
+   },
+   {
+    "pos": 270,
+    "latency_ms": 16.0258
+   },
+   {
+    "pos": 271,
+    "latency_ms": 16.5561
+   },
+   {
+    "pos": 272,
+    "latency_ms": 15.948
+   },
+   {
+    "pos": 273,
+    "latency_ms": 16.4764
+   },
+   {
+    "pos": 274,
+    "latency_ms": 16.5749
+   },
+   {
+    "pos": 275,
+    "latency_ms": 15.7768
+   },
+   {
+    "pos": 276,
+    "latency_ms": 16.6998
+   },
+   {
+    "pos": 277,
+    "latency_ms": 15.945
+   },
+   {
+    "pos": 278,
+    "latency_ms": 16.4018
+   },
+   {
+    "pos": 279,
+    "latency_ms": 15.937
+   },
+   {
+    "pos": 280,
+    "latency_ms": 15.7257
+   },
+   {
+    "pos": 281,
+    "latency_ms": 16.008
+   },
+   {
+    "pos": 282,
+    "latency_ms": 16.9123
+   },
+   {
+    "pos": 283,
+    "latency_ms": 17.697
+   },
+   {
+    "pos": 284,
+    "latency_ms": 17.5276
+   },
+   {
+    "pos": 285,
+    "latency_ms": 18.5251
+   },
+   {
+    "pos": 286,
+    "latency_ms": 17.6584
+   },
+   {
+    "pos": 287,
+    "latency_ms": 18.2372
+   },
+   {
+    "pos": 288,
+    "latency_ms": 17.7754
+   },
+   {
+    "pos": 289,
+    "latency_ms": 17.0785
+   },
+   {
+    "pos": 290,
+    "latency_ms": 18.1507
+   },
+   {
+    "pos": 291,
+    "latency_ms": 17.6424
+   },
+   {
+    "pos": 292,
+    "latency_ms": 17.3962
+   },
+   {
+    "pos": 293,
+    "latency_ms": 18.8673
+   },
+   {
+    "pos": 294,
+    "latency_ms": 19.0984
+   },
+   {
+    "pos": 295,
+    "latency_ms": 19.5287
+   },
+   {
+    "pos": 296,
+    "latency_ms": 17.5171
+   },
+   {
+    "pos": 297,
+    "latency_ms": 17.8773
+   },
+   {
+    "pos": 298,
+    "latency_ms": 16.5001
+   },
+   {
+    "pos": 299,
+    "latency_ms": 16.8937
+   },
+   {
+    "pos": 300,
+    "latency_ms": 16.5144
+   },
+   {
+    "pos": 301,
+    "latency_ms": 17.4706
+   },
+   {
+    "pos": 302,
+    "latency_ms": 18.417
+   },
+   {
+    "pos": 303,
+    "latency_ms": 16.4747
+   },
+   {
+    "pos": 304,
+    "latency_ms": 20.4057
+   },
+   {
+    "pos": 305,
+    "latency_ms": 17.9042
+   },
+   {
+    "pos": 306,
+    "latency_ms": 16.3428
+   },
+   {
+    "pos": 307,
+    "latency_ms": 17.7567
+   },
+   {
+    "pos": 308,
+    "latency_ms": 20.4744
+   },
+   {
+    "pos": 309,
+    "latency_ms": 18.0814
+   },
+   {
+    "pos": 310,
+    "latency_ms": 17.595
+   },
+   {
+    "pos": 311,
+    "latency_ms": 18.9269
+   },
+   {
+    "pos": 312,
+    "latency_ms": 17.7674
+   },
+   {
+    "pos": 313,
+    "latency_ms": 18.2445
+   },
+   {
+    "pos": 314,
+    "latency_ms": 18.7675
+   },
+   {
+    "pos": 315,
+    "latency_ms": 17.8995
+   },
+   {
+    "pos": 316,
+    "latency_ms": 18.0764
+   },
+   {
+    "pos": 317,
+    "latency_ms": 24.6916
+   },
+   {
+    "pos": 318,
+    "latency_ms": 17.5883
+   },
+   {
+    "pos": 319,
+    "latency_ms": 18.1362
+   },
+   {
+    "pos": 320,
+    "latency_ms": 19.1325
+   },
+   {
+    "pos": 321,
+    "latency_ms": 20.4581
+   },
+   {
+    "pos": 322,
+    "latency_ms": 20.7042
+   },
+   {
+    "pos": 323,
+    "latency_ms": 17.805
+   },
+   {
+    "pos": 324,
+    "latency_ms": 18.0633
+   },
+   {
+    "pos": 325,
+    "latency_ms": 18.479
+   },
+   {
+    "pos": 326,
+    "latency_ms": 17.8235
+   },
+   {
+    "pos": 327,
+    "latency_ms": 19.2561
+   },
+   {
+    "pos": 328,
+    "latency_ms": 18.7808
+   },
+   {
+    "pos": 329,
+    "latency_ms": 17.1282
+   },
+   {
+    "pos": 330,
+    "latency_ms": 18.6587
+   },
+   {
+    "pos": 331,
+    "latency_ms": 17.0599
+   },
+   {
+    "pos": 332,
+    "latency_ms": 21.6072
+   },
+   {
+    "pos": 333,
+    "latency_ms": 18.0515
+   },
+   {
+    "pos": 334,
+    "latency_ms": 20.6272
+   },
+   {
+    "pos": 335,
+    "latency_ms": 18.2573
+   },
+   {
+    "pos": 336,
+    "latency_ms": 18.2438
+   },
+   {
+    "pos": 337,
+    "latency_ms": 23.7055
+   },
+   {
+    "pos": 338,
+    "latency_ms": 18.1245
+   },
+   {
+    "pos": 339,
+    "latency_ms": 18.9901
+   },
+   {
+    "pos": 340,
+    "latency_ms": 18.512
+   },
+   {
+    "pos": 341,
+    "latency_ms": 19.257
+   },
+   {
+    "pos": 342,
+    "latency_ms": 18.5971
+   },
+   {
+    "pos": 343,
+    "latency_ms": 18.4336
+   },
+   {
+    "pos": 344,
+    "latency_ms": 18.6439
+   },
+   {
+    "pos": 345,
+    "latency_ms": 18.5505
+   },
+   {
+    "pos": 346,
+    "latency_ms": 17.7145
+   },
+   {
+    "pos": 347,
+    "latency_ms": 17.1776
+   },
+   {
+    "pos": 348,
+    "latency_ms": 17.853
+   },
+   {
+    "pos": 349,
+    "latency_ms": 17.5309
+   },
+   {
+    "pos": 350,
+    "latency_ms": 17.5074
+   },
+   {
+    "pos": 351,
+    "latency_ms": 17.011
+   },
+   {
+    "pos": 352,
+    "latency_ms": 17.8366
+   },
+   {
+    "pos": 353,
+    "latency_ms": 17.353
+   },
+   {
+    "pos": 354,
+    "latency_ms": 17.3455
+   },
+   {
+    "pos": 355,
+    "latency_ms": 17.8144
+   },
+   {
+    "pos": 356,
+    "latency_ms": 17.604
+   },
+   {
+    "pos": 357,
+    "latency_ms": 17.6027
+   },
+   {
+    "pos": 358,
+    "latency_ms": 17.0958
+   },
+   {
+    "pos": 359,
+    "latency_ms": 18.7344
+   },
+   {
+    "pos": 360,
+    "latency_ms": 27.7124
+   },
+   {
+    "pos": 361,
+    "latency_ms": 16.9486
+   },
+   {
+    "pos": 362,
+    "latency_ms": 17.1461
+   },
+   {
+    "pos": 363,
+    "latency_ms": 17.1742
+   },
+   {
+    "pos": 364,
+    "latency_ms": 17.698
+   },
+   {
+    "pos": 365,
+    "latency_ms": 17.6537
+   },
+   {
+    "pos": 366,
+    "latency_ms": 17.4743
+   },
+   {
+    "pos": 367,
+    "latency_ms": 18.661
+   },
+   {
+    "pos": 368,
+    "latency_ms": 18.2303
+   },
+   {
+    "pos": 369,
+    "latency_ms": 17.4225
+   },
+   {
+    "pos": 370,
+    "latency_ms": 17.553
+   },
+   {
+    "pos": 371,
+    "latency_ms": 18.0511
+   },
+   {
+    "pos": 372,
+    "latency_ms": 18.822
+   },
+   {
+    "pos": 373,
+    "latency_ms": 18.4987
+   },
+   {
+    "pos": 374,
+    "latency_ms": 17.8061
+   },
+   {
+    "pos": 375,
+    "latency_ms": 18.4131
+   },
+   {
+    "pos": 376,
+    "latency_ms": 18.1585
+   },
+   {
+    "pos": 377,
+    "latency_ms": 18.9109
+   },
+   {
+    "pos": 378,
+    "latency_ms": 18.825
+   },
+   {
+    "pos": 379,
+    "latency_ms": 18.5578
+   },
+   {
+    "pos": 380,
+    "latency_ms": 17.903
+   },
+   {
+    "pos": 381,
+    "latency_ms": 18.3081
+   },
+   {
+    "pos": 382,
+    "latency_ms": 17.8182
+   },
+   {
+    "pos": 383,
+    "latency_ms": 17.6469
+   },
+   {
+    "pos": 384,
+    "latency_ms": 18.1131
+   },
+   {
+    "pos": 385,
+    "latency_ms": 18.6004
+   },
+   {
+    "pos": 386,
+    "latency_ms": 18.019
+   },
+   {
+    "pos": 387,
+    "latency_ms": 17.8367
+   },
+   {
+    "pos": 388,
+    "latency_ms": 18.4113
+   },
+   {
+    "pos": 389,
+    "latency_ms": 18.7084
+   },
+   {
+    "pos": 390,
+    "latency_ms": 18.3055
+   },
+   {
+    "pos": 391,
+    "latency_ms": 18.4527
+   },
+   {
+    "pos": 392,
+    "latency_ms": 18.2017
+   },
+   {
+    "pos": 393,
+    "latency_ms": 18.0589
+   },
+   {
+    "pos": 394,
+    "latency_ms": 18.3816
+   },
+   {
+    "pos": 395,
+    "latency_ms": 18.2929
+   },
+   {
+    "pos": 396,
+    "latency_ms": 17.9085
+   },
+   {
+    "pos": 397,
+    "latency_ms": 18.5848
+   },
+   {
+    "pos": 398,
+    "latency_ms": 18.3376
+   },
+   {
+    "pos": 399,
+    "latency_ms": 18.4149
+   },
+   {
+    "pos": 400,
+    "latency_ms": 18.244
+   },
+   {
+    "pos": 401,
+    "latency_ms": 18.3705
+   },
+   {
+    "pos": 402,
+    "latency_ms": 18.3934
+   },
+   {
+    "pos": 403,
+    "latency_ms": 18.5509
+   },
+   {
+    "pos": 404,
+    "latency_ms": 18.4271
+   },
+   {
+    "pos": 405,
+    "latency_ms": 18.2645
+   },
+   {
+    "pos": 406,
+    "latency_ms": 19.084
+   },
+   {
+    "pos": 407,
+    "latency_ms": 18.4893
+   },
+   {
+    "pos": 408,
+    "latency_ms": 18.5838
+   },
+   {
+    "pos": 409,
+    "latency_ms": 18.336
+   },
+   {
+    "pos": 410,
+    "latency_ms": 18.9817
+   },
+   {
+    "pos": 411,
+    "latency_ms": 18.3028
+   },
+   {
+    "pos": 412,
+    "latency_ms": 21.7188
+   },
+   {
+    "pos": 413,
+    "latency_ms": 22.1829
+   },
+   {
+    "pos": 414,
+    "latency_ms": 20.2206
+   },
+   {
+    "pos": 415,
+    "latency_ms": 20.0736
+   },
+   {
+    "pos": 416,
+    "latency_ms": 20.1364
+   },
+   {
+    "pos": 417,
+    "latency_ms": 20.0131
+   },
+   {
+    "pos": 418,
+    "latency_ms": 22.7405
+   },
+   {
+    "pos": 419,
+    "latency_ms": 20.5623
+   },
+   {
+    "pos": 420,
+    "latency_ms": 22.753
+   },
+   {
+    "pos": 421,
+    "latency_ms": 19.9476
+   },
+   {
+    "pos": 422,
+    "latency_ms": 19.4294
+   },
+   {
+    "pos": 423,
+    "latency_ms": 20.1021
+   },
+   {
+    "pos": 424,
+    "latency_ms": 18.8984
+   },
+   {
+    "pos": 425,
+    "latency_ms": 20.068
+   },
+   {
+    "pos": 426,
+    "latency_ms": 18.5327
+   },
+   {
+    "pos": 427,
+    "latency_ms": 19.0153
+   },
+   {
+    "pos": 428,
+    "latency_ms": 18.637
+   },
+   {
+    "pos": 429,
+    "latency_ms": 18.8805
+   },
+   {
+    "pos": 430,
+    "latency_ms": 18.4993
+   },
+   {
+    "pos": 431,
+    "latency_ms": 19.1666
+   },
+   {
+    "pos": 432,
+    "latency_ms": 18.3292
+   },
+   {
+    "pos": 433,
+    "latency_ms": 19.5954
+   },
+   {
+    "pos": 434,
+    "latency_ms": 19.8465
+   },
+   {
+    "pos": 435,
+    "latency_ms": 18.5923
+   },
+   {
+    "pos": 436,
+    "latency_ms": 19.0277
+   },
+   {
+    "pos": 437,
+    "latency_ms": 18.4858
+   },
+   {
+    "pos": 438,
+    "latency_ms": 18.9715
+   },
+   {
+    "pos": 439,
+    "latency_ms": 18.5766
+   },
+   {
+    "pos": 440,
+    "latency_ms": 18.9113
+   },
+   {
+    "pos": 441,
+    "latency_ms": 18.6035
+   },
+   {
+    "pos": 442,
+    "latency_ms": 20.0352
+   },
+   {
+    "pos": 443,
+    "latency_ms": 18.4272
+   },
+   {
+    "pos": 444,
+    "latency_ms": 18.9634
+   },
+   {
+    "pos": 445,
+    "latency_ms": 18.7198
+   },
+   {
+    "pos": 446,
+    "latency_ms": 19.4091
+   },
+   {
+    "pos": 447,
+    "latency_ms": 19.2581
+   },
+   {
+    "pos": 448,
+    "latency_ms": 19.5138
+   },
+   {
+    "pos": 449,
+    "latency_ms": 19.8682
+   },
+   {
+    "pos": 450,
+    "latency_ms": 19.4851
+   },
+   {
+    "pos": 451,
+    "latency_ms": 18.9691
+   },
+   {
+    "pos": 452,
+    "latency_ms": 18.764
+   },
+   {
+    "pos": 453,
+    "latency_ms": 19.6009
+   },
+   {
+    "pos": 454,
+    "latency_ms": 19.2691
+   },
+   {
+    "pos": 455,
+    "latency_ms": 19.1971
+   },
+   {
+    "pos": 456,
+    "latency_ms": 19.2996
+   },
+   {
+    "pos": 457,
+    "latency_ms": 21.3845
+   },
+   {
+    "pos": 458,
+    "latency_ms": 19.2174
+   },
+   {
+    "pos": 459,
+    "latency_ms": 19.001
+   },
+   {
+    "pos": 460,
+    "latency_ms": 20.2025
+   },
+   {
+    "pos": 461,
+    "latency_ms": 19.3699
+   },
+   {
+    "pos": 462,
+    "latency_ms": 19.3211
+   },
+   {
+    "pos": 463,
+    "latency_ms": 19.4947
+   },
+   {
+    "pos": 464,
+    "latency_ms": 20.6656
+   },
+   {
+    "pos": 465,
+    "latency_ms": 19.8869
+   },
+   {
+    "pos": 466,
+    "latency_ms": 20.1734
+   },
+   {
+    "pos": 467,
+    "latency_ms": 19.026
+   },
+   {
+    "pos": 468,
+    "latency_ms": 19.6409
+   },
+   {
+    "pos": 469,
+    "latency_ms": 19.8582
+   },
+   {
+    "pos": 470,
+    "latency_ms": 19.5944
+   },
+   {
+    "pos": 471,
+    "latency_ms": 20.0002
+   },
+   {
+    "pos": 472,
+    "latency_ms": 19.6089
+   },
+   {
+    "pos": 473,
+    "latency_ms": 20.435
+   },
+   {
+    "pos": 474,
+    "latency_ms": 19.691
+   },
+   {
+    "pos": 475,
+    "latency_ms": 20.1478
+   },
+   {
+    "pos": 476,
+    "latency_ms": 20.0773
+   },
+   {
+    "pos": 477,
+    "latency_ms": 19.769
+   },
+   {
+    "pos": 478,
+    "latency_ms": 20.2618
+   },
+   {
+    "pos": 479,
+    "latency_ms": 21.3092
+   },
+   {
+    "pos": 480,
+    "latency_ms": 19.2791
+   },
+   {
+    "pos": 481,
+    "latency_ms": 18.7996
+   },
+   {
+    "pos": 482,
+    "latency_ms": 19.6381
+   },
+   {
+    "pos": 483,
+    "latency_ms": 19.9376
+   },
+   {
+    "pos": 484,
+    "latency_ms": 19.0516
+   },
+   {
+    "pos": 485,
+    "latency_ms": 19.6873
+   },
+   {
+    "pos": 486,
+    "latency_ms": 19.7017
+   },
+   {
+    "pos": 487,
+    "latency_ms": 19.9448
+   },
+   {
+    "pos": 488,
+    "latency_ms": 19.5937
+   },
+   {
+    "pos": 489,
+    "latency_ms": 19.7733
+   },
+   {
+    "pos": 490,
+    "latency_ms": 19.7435
+   },
+   {
+    "pos": 491,
+    "latency_ms": 19.2567
+   },
+   {
+    "pos": 492,
+    "latency_ms": 19.8395
+   },
+   {
+    "pos": 493,
+    "latency_ms": 20.6991
+   },
+   {
+    "pos": 494,
+    "latency_ms": 21.1711
+   },
+   {
+    "pos": 495,
+    "latency_ms": 20.335
+   },
+   {
+    "pos": 496,
+    "latency_ms": 19.5968
+   },
+   {
+    "pos": 497,
+    "latency_ms": 19.9276
+   },
+   {
+    "pos": 498,
+    "latency_ms": 19.6286
+   },
+   {
+    "pos": 499,
+    "latency_ms": 19.9509
+   },
+   {
+    "pos": 500,
+    "latency_ms": 20.2089
+   },
+   {
+    "pos": 501,
+    "latency_ms": 19.4342
+   },
+   {
+    "pos": 502,
+    "latency_ms": 20.0146
+   },
+   {
+    "pos": 503,
+    "latency_ms": 19.5289
+   },
+   {
+    "pos": 504,
+    "latency_ms": 20.0446
+   },
+   {
+    "pos": 505,
+    "latency_ms": 20.1076
+   },
+   {
+    "pos": 506,
+    "latency_ms": 20.5153
+   },
+   {
+    "pos": 507,
+    "latency_ms": 20.0472
+   },
+   {
+    "pos": 508,
+    "latency_ms": 20.8893
+   },
+   {
+    "pos": 509,
+    "latency_ms": 21.0629
+   },
+   {
+    "pos": 510,
+    "latency_ms": 20.1576
+   },
+   {
+    "pos": 511,
+    "latency_ms": 19.8322
+   },
+   {
+    "pos": 512,
+    "latency_ms": 20.1243
+   },
+   {
+    "pos": 513,
+    "latency_ms": 20.0547
+   },
+   {
+    "pos": 514,
+    "latency_ms": 20.1748
+   },
+   {
+    "pos": 515,
+    "latency_ms": 20.1996
+   },
+   {
+    "pos": 516,
+    "latency_ms": 20.0052
+   },
+   {
+    "pos": 517,
+    "latency_ms": 21.2238
+   },
+   {
+    "pos": 518,
+    "latency_ms": 20.486
+   },
+   {
+    "pos": 519,
+    "latency_ms": 19.6927
+   },
+   {
+    "pos": 520,
+    "latency_ms": 20.5275
+   },
+   {
+    "pos": 521,
+    "latency_ms": 19.6645
+   },
+   {
+    "pos": 522,
+    "latency_ms": 20.4927
+   },
+   {
+    "pos": 523,
+    "latency_ms": 21.9537
+   },
+   {
+    "pos": 524,
+    "latency_ms": 20.5402
+   },
+   {
+    "pos": 525,
+    "latency_ms": 20.3427
+   },
+   {
+    "pos": 526,
+    "latency_ms": 21.235
+   },
+   {
+    "pos": 527,
+    "latency_ms": 20.3858
+   },
+   {
+    "pos": 528,
+    "latency_ms": 24.0524
+   },
+   {
+    "pos": 529,
+    "latency_ms": 21.4386
+   },
+   {
+    "pos": 530,
+    "latency_ms": 21.617
+   },
+   {
+    "pos": 531,
+    "latency_ms": 22.7638
+   },
+   {
+    "pos": 532,
+    "latency_ms": 21.0358
+   },
+   {
+    "pos": 533,
+    "latency_ms": 22.0301
+   },
+   {
+    "pos": 534,
+    "latency_ms": 21.8731
+   },
+   {
+    "pos": 535,
+    "latency_ms": 21.8486
+   },
+   {
+    "pos": 536,
+    "latency_ms": 21.6267
+   },
+   {
+    "pos": 537,
+    "latency_ms": 21.7459
+   },
+   {
+    "pos": 538,
+    "latency_ms": 24.7984
+   },
+   {
+    "pos": 539,
+    "latency_ms": 20.8848
+   },
+   {
+    "pos": 540,
+    "latency_ms": 19.8305
+   },
+   {
+    "pos": 541,
+    "latency_ms": 20.55
+   },
+   {
+    "pos": 542,
+    "latency_ms": 20.7092
+   },
+   {
+    "pos": 543,
+    "latency_ms": 20.2831
+   },
+   {
+    "pos": 544,
+    "latency_ms": 20.6143
+   },
+   {
+    "pos": 545,
+    "latency_ms": 20.6879
+   },
+   {
+    "pos": 546,
+    "latency_ms": 22.7372
+   },
+   {
+    "pos": 547,
+    "latency_ms": 21.1019
+   },
+   {
+    "pos": 548,
+    "latency_ms": 20.2699
+   },
+   {
+    "pos": 549,
+    "latency_ms": 21.8131
+   },
+   {
+    "pos": 550,
+    "latency_ms": 20.9099
+   },
+   {
+    "pos": 551,
+    "latency_ms": 20.5781
+   },
+   {
+    "pos": 552,
+    "latency_ms": 21.1244
+   },
+   {
+    "pos": 553,
+    "latency_ms": 21.0731
+   },
+   {
+    "pos": 554,
+    "latency_ms": 21.2564
+   },
+   {
+    "pos": 555,
+    "latency_ms": 21.1864
+   },
+   {
+    "pos": 556,
+    "latency_ms": 20.7728
+   },
+   {
+    "pos": 557,
+    "latency_ms": 21.6152
+   },
+   {
+    "pos": 558,
+    "latency_ms": 21.2259
+   },
+   {
+    "pos": 559,
+    "latency_ms": 20.6014
+   },
+   {
+    "pos": 560,
+    "latency_ms": 27.0092
+   },
+   {
+    "pos": 561,
+    "latency_ms": 24.3069
+   },
+   {
+    "pos": 562,
+    "latency_ms": 23.2122
+   },
+   {
+    "pos": 563,
+    "latency_ms": 21.1521
+   },
+   {
+    "pos": 564,
+    "latency_ms": 21.7013
+   },
+   {
+    "pos": 565,
+    "latency_ms": 21.3985
+   },
+   {
+    "pos": 566,
+    "latency_ms": 24.4146
+   },
+   {
+    "pos": 567,
+    "latency_ms": 24.0518
+   },
+   {
+    "pos": 568,
+    "latency_ms": 23.8349
+   },
+   {
+    "pos": 569,
+    "latency_ms": 22.996
+   },
+   {
+    "pos": 570,
+    "latency_ms": 23.6754
+   },
+   {
+    "pos": 571,
+    "latency_ms": 21.9922
+   },
+   {
+    "pos": 572,
+    "latency_ms": 21.1155
+   },
+   {
+    "pos": 573,
+    "latency_ms": 21.4958
+   },
+   {
+    "pos": 574,
+    "latency_ms": 21.4802
+   },
+   {
+    "pos": 575,
+    "latency_ms": 22.031
+   },
+   {
+    "pos": 576,
+    "latency_ms": 21.4099
+   },
+   {
+    "pos": 577,
+    "latency_ms": 21.3323
+   },
+   {
+    "pos": 578,
+    "latency_ms": 22.4692
+   },
+   {
+    "pos": 579,
+    "latency_ms": 23.0319
+   },
+   {
+    "pos": 580,
+    "latency_ms": 20.9973
+   },
+   {
+    "pos": 581,
+    "latency_ms": 21.7019
+   },
+   {
+    "pos": 582,
+    "latency_ms": 22.0683
+   },
+   {
+    "pos": 583,
+    "latency_ms": 21.1923
+   },
+   {
+    "pos": 584,
+    "latency_ms": 22.4453
+   },
+   {
+    "pos": 585,
+    "latency_ms": 24.1849
+   },
+   {
+    "pos": 586,
+    "latency_ms": 21.6146
+   },
+   {
+    "pos": 587,
+    "latency_ms": 21.821
+   },
+   {
+    "pos": 588,
+    "latency_ms": 21.6191
+   },
+   {
+    "pos": 589,
+    "latency_ms": 21.7771
+   },
+   {
+    "pos": 590,
+    "latency_ms": 21.2797
+   },
+   {
+    "pos": 591,
+    "latency_ms": 21.6341
+   },
+   {
+    "pos": 592,
+    "latency_ms": 21.6705
+   },
+   {
+    "pos": 593,
+    "latency_ms": 21.3387
+   },
+   {
+    "pos": 594,
+    "latency_ms": 22.0304
+   },
+   {
+    "pos": 595,
+    "latency_ms": 20.9957
+   },
+   {
+    "pos": 596,
+    "latency_ms": 21.0463
+   },
+   {
+    "pos": 597,
+    "latency_ms": 21.8085
+   },
+   {
+    "pos": 598,
+    "latency_ms": 21.4503
+   },
+   {
+    "pos": 599,
+    "latency_ms": 21.2795
+   },
+   {
+    "pos": 600,
+    "latency_ms": 22.4356
+   },
+   {
+    "pos": 601,
+    "latency_ms": 21.8531
+   },
+   {
+    "pos": 602,
+    "latency_ms": 21.7016
+   },
+   {
+    "pos": 603,
+    "latency_ms": 21.4757
+   },
+   {
+    "pos": 604,
+    "latency_ms": 21.9673
+   },
+   {
+    "pos": 605,
+    "latency_ms": 21.8926
+   },
+   {
+    "pos": 606,
+    "latency_ms": 23.1712
+   },
+   {
+    "pos": 607,
+    "latency_ms": 22.582
+   },
+   {
+    "pos": 608,
+    "latency_ms": 22.6666
+   },
+   {
+    "pos": 609,
+    "latency_ms": 21.8658
+   },
+   {
+    "pos": 610,
+    "latency_ms": 22.5951
+   },
+   {
+    "pos": 611,
+    "latency_ms": 22.5499
+   },
+   {
+    "pos": 612,
+    "latency_ms": 21.8958
+   },
+   {
+    "pos": 613,
+    "latency_ms": 22.2892
+   },
+   {
+    "pos": 614,
+    "latency_ms": 22.0111
+   },
+   {
+    "pos": 615,
+    "latency_ms": 21.6287
+   },
+   {
+    "pos": 616,
+    "latency_ms": 22.3397
+   },
+   {
+    "pos": 617,
+    "latency_ms": 22.0845
+   },
+   {
+    "pos": 618,
+    "latency_ms": 22.2234
+   },
+   {
+    "pos": 619,
+    "latency_ms": 22.6609
+   },
+   {
+    "pos": 620,
+    "latency_ms": 22.2324
+   },
+   {
+    "pos": 621,
+    "latency_ms": 21.6087
+   },
+   {
+    "pos": 622,
+    "latency_ms": 22.077
+   },
+   {
+    "pos": 623,
+    "latency_ms": 22.1771
+   },
+   {
+    "pos": 624,
+    "latency_ms": 21.6953
+   },
+   {
+    "pos": 625,
+    "latency_ms": 22.5485
+   },
+   {
+    "pos": 626,
+    "latency_ms": 22.6177
+   },
+   {
+    "pos": 627,
+    "latency_ms": 22.0051
+   },
+   {
+    "pos": 628,
+    "latency_ms": 22.3942
+   },
+   {
+    "pos": 629,
+    "latency_ms": 22.1425
+   },
+   {
+    "pos": 630,
+    "latency_ms": 22.6513
+   },
+   {
+    "pos": 631,
+    "latency_ms": 22.4714
+   },
+   {
+    "pos": 632,
+    "latency_ms": 23.5432
+   },
+   {
+    "pos": 633,
+    "latency_ms": 22.0419
+   },
+   {
+    "pos": 634,
+    "latency_ms": 22.3338
+   },
+   {
+    "pos": 635,
+    "latency_ms": 23.281
+   },
+   {
+    "pos": 636,
+    "latency_ms": 22.09
+   },
+   {
+    "pos": 637,
+    "latency_ms": 22.3208
+   },
+   {
+    "pos": 638,
+    "latency_ms": 22.9127
+   },
+   {
+    "pos": 639,
+    "latency_ms": 22.4516
+   },
+   {
+    "pos": 640,
+    "latency_ms": 21.939
+   },
+   {
+    "pos": 641,
+    "latency_ms": 22.5751
+   },
+   {
+    "pos": 642,
+    "latency_ms": 24.3235
+   },
+   {
+    "pos": 643,
+    "latency_ms": 23.2429
+   },
+   {
+    "pos": 644,
+    "latency_ms": 23.7031
+   },
+   {
+    "pos": 645,
+    "latency_ms": 22.9295
+   },
+   {
+    "pos": 646,
+    "latency_ms": 27.6812
+   },
+   {
+    "pos": 647,
+    "latency_ms": 22.3777
+   },
+   {
+    "pos": 648,
+    "latency_ms": 22.7151
+   },
+   {
+    "pos": 649,
+    "latency_ms": 23.0864
+   },
+   {
+    "pos": 650,
+    "latency_ms": 25.7606
+   },
+   {
+    "pos": 651,
+    "latency_ms": 23.5171
+   },
+   {
+    "pos": 652,
+    "latency_ms": 23.6057
+   },
+   {
+    "pos": 653,
+    "latency_ms": 23.3601
+   },
+   {
+    "pos": 654,
+    "latency_ms": 24.1676
+   },
+   {
+    "pos": 655,
+    "latency_ms": 23.6513
+   },
+   {
+    "pos": 656,
+    "latency_ms": 24.2212
+   },
+   {
+    "pos": 657,
+    "latency_ms": 24.3791
+   },
+   {
+    "pos": 658,
+    "latency_ms": 24.4211
+   },
+   {
+    "pos": 659,
+    "latency_ms": 23.4241
+   },
+   {
+    "pos": 660,
+    "latency_ms": 25.0026
+   },
+   {
+    "pos": 661,
+    "latency_ms": 23.5114
+   },
+   {
+    "pos": 662,
+    "latency_ms": 24.6865
+   },
+   {
+    "pos": 663,
+    "latency_ms": 26.8516
+   },
+   {
+    "pos": 664,
+    "latency_ms": 25.1561
+   },
+   {
+    "pos": 665,
+    "latency_ms": 26.2972
+   },
+   {
+    "pos": 666,
+    "latency_ms": 29.5302
+   },
+   {
+    "pos": 667,
+    "latency_ms": 24.0154
+   },
+   {
+    "pos": 668,
+    "latency_ms": 24.0536
+   },
+   {
+    "pos": 669,
+    "latency_ms": 24.267
+   },
+   {
+    "pos": 670,
+    "latency_ms": 24.1966
+   },
+   {
+    "pos": 671,
+    "latency_ms": 23.4806
+   },
+   {
+    "pos": 672,
+    "latency_ms": 23.7103
+   },
+   {
+    "pos": 673,
+    "latency_ms": 23.7094
+   },
+   {
+    "pos": 674,
+    "latency_ms": 25.0587
+   },
+   {
+    "pos": 675,
+    "latency_ms": 24.9165
+   },
+   {
+    "pos": 676,
+    "latency_ms": 23.9341
+   },
+   {
+    "pos": 677,
+    "latency_ms": 24.1594
+   },
+   {
+    "pos": 678,
+    "latency_ms": 26.6614
+   },
+   {
+    "pos": 679,
+    "latency_ms": 27.9433
+   },
+   {
+    "pos": 680,
+    "latency_ms": 25.05
+   },
+   {
+    "pos": 681,
+    "latency_ms": 24.7797
+   },
+   {
+    "pos": 682,
+    "latency_ms": 24.642
+   },
+   {
+    "pos": 683,
+    "latency_ms": 24.4024
+   },
+   {
+    "pos": 684,
+    "latency_ms": 26.0927
+   },
+   {
+    "pos": 685,
+    "latency_ms": 24.6126
+   },
+   {
+    "pos": 686,
+    "latency_ms": 25.8903
+   },
+   {
+    "pos": 687,
+    "latency_ms": 25.5433
+   },
+   {
+    "pos": 688,
+    "latency_ms": 24.7535
+   },
+   {
+    "pos": 689,
+    "latency_ms": 25.0154
+   },
+   {
+    "pos": 690,
+    "latency_ms": 24.4315
+   },
+   {
+    "pos": 691,
+    "latency_ms": 24.9417
+   },
+   {
+    "pos": 692,
+    "latency_ms": 24.7776
+   },
+   {
+    "pos": 693,
+    "latency_ms": 26.6907
+   },
+   {
+    "pos": 694,
+    "latency_ms": 27.2703
+   },
+   {
+    "pos": 695,
+    "latency_ms": 30.6167
+   },
+   {
+    "pos": 696,
+    "latency_ms": 24.9643
+   },
+   {
+    "pos": 697,
+    "latency_ms": 25.666
+   },
+   {
+    "pos": 698,
+    "latency_ms": 24.5399
+   },
+   {
+    "pos": 699,
+    "latency_ms": 24.5934
+   },
+   {
+    "pos": 700,
+    "latency_ms": 24.9358
+   },
+   {
+    "pos": 701,
+    "latency_ms": 23.9626
+   },
+   {
+    "pos": 702,
+    "latency_ms": 23.3098
+   },
+   {
+    "pos": 703,
+    "latency_ms": 24.1689
+   },
+   {
+    "pos": 704,
+    "latency_ms": 23.6185
+   },
+   {
+    "pos": 705,
+    "latency_ms": 24.2172
+   },
+   {
+    "pos": 706,
+    "latency_ms": 26.7241
+   },
+   {
+    "pos": 707,
+    "latency_ms": 27.6552
+   },
+   {
+    "pos": 708,
+    "latency_ms": 26.3712
+   },
+   {
+    "pos": 709,
+    "latency_ms": 29.9882
+   },
+   {
+    "pos": 710,
+    "latency_ms": 25.774
+   },
+   {
+    "pos": 711,
+    "latency_ms": 24.8283
+   },
+   {
+    "pos": 712,
+    "latency_ms": 25.6155
+   },
+   {
+    "pos": 713,
+    "latency_ms": 32.031
+   },
+   {
+    "pos": 714,
+    "latency_ms": 24.8891
+   },
+   {
+    "pos": 715,
+    "latency_ms": 26.4902
+   },
+   {
+    "pos": 716,
+    "latency_ms": 26.1336
+   },
+   {
+    "pos": 717,
+    "latency_ms": 25.788
+   },
+   {
+    "pos": 718,
+    "latency_ms": 34.7689
+   },
+   {
+    "pos": 719,
+    "latency_ms": 23.3914
+   },
+   {
+    "pos": 720,
+    "latency_ms": 23.41
+   },
+   {
+    "pos": 721,
+    "latency_ms": 23.8945
+   },
+   {
+    "pos": 722,
+    "latency_ms": 23.9437
+   },
+   {
+    "pos": 723,
+    "latency_ms": 25.7104
+   },
+   {
+    "pos": 724,
+    "latency_ms": 24.0695
+   },
+   {
+    "pos": 725,
+    "latency_ms": 23.544
+   },
+   {
+    "pos": 726,
+    "latency_ms": 24.7312
+   },
+   {
+    "pos": 727,
+    "latency_ms": 24.644
+   },
+   {
+    "pos": 728,
+    "latency_ms": 27.5524
+   },
+   {
+    "pos": 729,
+    "latency_ms": 28.533
+   },
+   {
+    "pos": 730,
+    "latency_ms": 25.5266
+   },
+   {
+    "pos": 731,
+    "latency_ms": 26.3656
+   },
+   {
+    "pos": 732,
+    "latency_ms": 26.2741
+   },
+   {
+    "pos": 733,
+    "latency_ms": 26.9566
+   },
+   {
+    "pos": 734,
+    "latency_ms": 25.8863
+   },
+   {
+    "pos": 735,
+    "latency_ms": 26.7857
+   },
+   {
+    "pos": 736,
+    "latency_ms": 26.492
+   },
+   {
+    "pos": 737,
+    "latency_ms": 25.5993
+   },
+   {
+    "pos": 738,
+    "latency_ms": 25.7846
+   },
+   {
+    "pos": 739,
+    "latency_ms": 24.9604
+   },
+   {
+    "pos": 740,
+    "latency_ms": 25.4195
+   },
+   {
+    "pos": 741,
+    "latency_ms": 25.3635
+   },
+   {
+    "pos": 742,
+    "latency_ms": 26.5438
+   },
+   {
+    "pos": 743,
+    "latency_ms": 25.0771
+   },
+   {
+    "pos": 744,
+    "latency_ms": 25.6603
+   },
+   {
+    "pos": 745,
+    "latency_ms": 25.6116
+   },
+   {
+    "pos": 746,
+    "latency_ms": 25.635
+   },
+   {
+    "pos": 747,
+    "latency_ms": 25.3641
+   },
+   {
+    "pos": 748,
+    "latency_ms": 25.5743
+   },
+   {
+    "pos": 749,
+    "latency_ms": 25.9376
+   },
+   {
+    "pos": 750,
+    "latency_ms": 25.4741
+   },
+   {
+    "pos": 751,
+    "latency_ms": 25.6471
+   },
+   {
+    "pos": 752,
+    "latency_ms": 25.4544
+   },
+   {
+    "pos": 753,
+    "latency_ms": 25.5045
+   },
+   {
+    "pos": 754,
+    "latency_ms": 26.1773
+   },
+   {
+    "pos": 755,
+    "latency_ms": 26.05
+   },
+   {
+    "pos": 756,
+    "latency_ms": 25.5187
+   },
+   {
+    "pos": 757,
+    "latency_ms": 25.9488
+   },
+   {
+    "pos": 758,
+    "latency_ms": 25.9074
+   },
+   {
+    "pos": 759,
+    "latency_ms": 25.9822
+   },
+   {
+    "pos": 760,
+    "latency_ms": 25.7997
+   },
+   {
+    "pos": 761,
+    "latency_ms": 25.3881
+   },
+   {
+    "pos": 762,
+    "latency_ms": 25.6961
+   },
+   {
+    "pos": 763,
+    "latency_ms": 25.9815
+   },
+   {
+    "pos": 764,
+    "latency_ms": 25.9283
+   },
+   {
+    "pos": 765,
+    "latency_ms": 27.9623
+   },
+   {
+    "pos": 766,
+    "latency_ms": 26.9071
+   },
+   {
+    "pos": 767,
+    "latency_ms": 26.3646
+   },
+   {
+    "pos": 768,
+    "latency_ms": 25.6873
+   },
+   {
+    "pos": 769,
+    "latency_ms": 26.3437
+   },
+   {
+    "pos": 770,
+    "latency_ms": 25.3909
+   },
+   {
+    "pos": 771,
+    "latency_ms": 26.3077
+   },
+   {
+    "pos": 772,
+    "latency_ms": 30.1151
+   },
+   {
+    "pos": 773,
+    "latency_ms": 25.5215
+   },
+   {
+    "pos": 774,
+    "latency_ms": 25.9205
+   },
+   {
+    "pos": 775,
+    "latency_ms": 25.3428
+   },
+   {
+    "pos": 776,
+    "latency_ms": 25.9958
+   },
+   {
+    "pos": 777,
+    "latency_ms": 26.0642
+   },
+   {
+    "pos": 778,
+    "latency_ms": 27.6146
+   },
+   {
+    "pos": 779,
+    "latency_ms": 26.3791
+   },
+   {
+    "pos": 780,
+    "latency_ms": 25.6378
+   },
+   {
+    "pos": 781,
+    "latency_ms": 26.0767
+   },
+   {
+    "pos": 782,
+    "latency_ms": 28.0293
+   },
+   {
+    "pos": 783,
+    "latency_ms": 26.6817
+   },
+   {
+    "pos": 784,
+    "latency_ms": 26.6439
+   },
+   {
+    "pos": 785,
+    "latency_ms": 25.953
+   },
+   {
+    "pos": 786,
+    "latency_ms": 26.4846
+   },
+   {
+    "pos": 787,
+    "latency_ms": 26.3008
+   },
+   {
+    "pos": 788,
+    "latency_ms": 26.2622
+   },
+   {
+    "pos": 789,
+    "latency_ms": 26.7181
+   },
+   {
+    "pos": 790,
+    "latency_ms": 25.9545
+   },
+   {
+    "pos": 791,
+    "latency_ms": 33.5635
+   },
+   {
+    "pos": 792,
+    "latency_ms": 28.9255
+   },
+   {
+    "pos": 793,
+    "latency_ms": 26.555
+   },
+   {
+    "pos": 794,
+    "latency_ms": 26.1615
+   },
+   {
+    "pos": 795,
+    "latency_ms": 26.2232
+   },
+   {
+    "pos": 796,
+    "latency_ms": 26.154
+   },
+   {
+    "pos": 797,
+    "latency_ms": 27.0585
+   },
+   {
+    "pos": 798,
+    "latency_ms": 26.63
+   },
+   {
+    "pos": 799,
+    "latency_ms": 26.5771
+   },
+   {
+    "pos": 800,
+    "latency_ms": 26.5085
+   },
+   {
+    "pos": 801,
+    "latency_ms": 25.7701
+   },
+   {
+    "pos": 802,
+    "latency_ms": 26.5907
+   },
+   {
+    "pos": 803,
+    "latency_ms": 26.9507
+   },
+   {
+    "pos": 804,
+    "latency_ms": 26.1724
+   },
+   {
+    "pos": 805,
+    "latency_ms": 26.7672
+   },
+   {
+    "pos": 806,
+    "latency_ms": 25.7414
+   },
+   {
+    "pos": 807,
+    "latency_ms": 28.9254
+   },
+   {
+    "pos": 808,
+    "latency_ms": 27.3574
+   },
+   {
+    "pos": 809,
+    "latency_ms": 30.6927
+   },
+   {
+    "pos": 810,
+    "latency_ms": 29.4872
+   },
+   {
+    "pos": 811,
+    "latency_ms": 29.6472
+   },
+   {
+    "pos": 812,
+    "latency_ms": 28.1778
+   },
+   {
+    "pos": 813,
+    "latency_ms": 26.4613
+   },
+   {
+    "pos": 814,
+    "latency_ms": 47.9852
+   },
+   {
+    "pos": 815,
+    "latency_ms": 31.7501
+   },
+   {
+    "pos": 816,
+    "latency_ms": 34.1659
+   },
+   {
+    "pos": 817,
+    "latency_ms": 44.8426
+   },
+   {
+    "pos": 818,
+    "latency_ms": 29.1962
+   },
+   {
+    "pos": 819,
+    "latency_ms": 27.2752
+   },
+   {
+    "pos": 820,
+    "latency_ms": 28.0778
+   },
+   {
+    "pos": 821,
+    "latency_ms": 31.3779
+   },
+   {
+    "pos": 822,
+    "latency_ms": 32.0387
+   },
+   {
+    "pos": 823,
+    "latency_ms": 26.8791
+   },
+   {
+    "pos": 824,
+    "latency_ms": 27.6917
+   },
+   {
+    "pos": 825,
+    "latency_ms": 26.4657
+   },
+   {
+    "pos": 826,
+    "latency_ms": 27.0087
+   },
+   {
+    "pos": 827,
+    "latency_ms": 27.629
+   },
+   {
+    "pos": 828,
+    "latency_ms": 34.3427
+   },
+   {
+    "pos": 829,
+    "latency_ms": 26.7483
+   },
+   {
+    "pos": 830,
+    "latency_ms": 28.8741
+   },
+   {
+    "pos": 831,
+    "latency_ms": 26.6841
+   },
+   {
+    "pos": 832,
+    "latency_ms": 26.127
+   },
+   {
+    "pos": 833,
+    "latency_ms": 27.0946
+   },
+   {
+    "pos": 834,
+    "latency_ms": 26.604
+   },
+   {
+    "pos": 835,
+    "latency_ms": 25.9197
+   },
+   {
+    "pos": 836,
+    "latency_ms": 26.461
+   },
+   {
+    "pos": 837,
+    "latency_ms": 28.5154
+   },
+   {
+    "pos": 838,
+    "latency_ms": 29.5098
+   },
+   {
+    "pos": 839,
+    "latency_ms": 26.5443
+   },
+   {
+    "pos": 840,
+    "latency_ms": 26.4644
+   },
+   {
+    "pos": 841,
+    "latency_ms": 26.1223
+   },
+   {
+    "pos": 842,
+    "latency_ms": 27.0659
+   },
+   {
+    "pos": 843,
+    "latency_ms": 26.7123
+   },
+   {
+    "pos": 844,
+    "latency_ms": 26.9671
+   },
+   {
+    "pos": 845,
+    "latency_ms": 26.9959
+   },
+   {
+    "pos": 846,
+    "latency_ms": 26.1351
+   },
+   {
+    "pos": 847,
+    "latency_ms": 27.0429
+   },
+   {
+    "pos": 848,
+    "latency_ms": 27.5615
+   },
+   {
+    "pos": 849,
+    "latency_ms": 27.6236
+   },
+   {
+    "pos": 850,
+    "latency_ms": 26.7625
+   },
+   {
+    "pos": 851,
+    "latency_ms": 26.4815
+   },
+   {
+    "pos": 852,
+    "latency_ms": 27.0824
+   },
+   {
+    "pos": 853,
+    "latency_ms": 27.0358
+   },
+   {
+    "pos": 854,
+    "latency_ms": 26.9936
+   },
+   {
+    "pos": 855,
+    "latency_ms": 27.5452
+   },
+   {
+    "pos": 856,
+    "latency_ms": 26.6144
+   },
+   {
+    "pos": 857,
+    "latency_ms": 26.8844
+   },
+   {
+    "pos": 858,
+    "latency_ms": 26.7381
+   },
+   {
+    "pos": 859,
+    "latency_ms": 27.3277
+   },
+   {
+    "pos": 860,
+    "latency_ms": 27.8589
+   },
+   {
+    "pos": 861,
+    "latency_ms": 28.8733
+   },
+   {
+    "pos": 862,
+    "latency_ms": 30.8094
+   },
+   {
+    "pos": 863,
+    "latency_ms": 35.3621
+   },
+   {
+    "pos": 864,
+    "latency_ms": 37.1826
+   },
+   {
+    "pos": 865,
+    "latency_ms": 26.5693
+   },
+   {
+    "pos": 866,
+    "latency_ms": 26.8967
+   },
+   {
+    "pos": 867,
+    "latency_ms": 27.903
+   },
+   {
+    "pos": 868,
+    "latency_ms": 27.255
+   },
+   {
+    "pos": 869,
+    "latency_ms": 31.5279
+   },
+   {
+    "pos": 870,
+    "latency_ms": 31.6401
+   },
+   {
+    "pos": 871,
+    "latency_ms": 28.7497
+   },
+   {
+    "pos": 872,
+    "latency_ms": 34.2355
+   },
+   {
+    "pos": 873,
+    "latency_ms": 27.026
+   },
+   {
+    "pos": 874,
+    "latency_ms": 32.32
+   },
+   {
+    "pos": 875,
+    "latency_ms": 26.2649
+   },
+   {
+    "pos": 876,
+    "latency_ms": 27.7974
+   },
+   {
+    "pos": 877,
+    "latency_ms": 30.0402
+   },
+   {
+    "pos": 878,
+    "latency_ms": 32.6559
+   },
+   {
+    "pos": 879,
+    "latency_ms": 33.0058
+   },
+   {
+    "pos": 880,
+    "latency_ms": 29.7353
+   },
+   {
+    "pos": 881,
+    "latency_ms": 30.1404
+   },
+   {
+    "pos": 882,
+    "latency_ms": 30.0614
+   },
+   {
+    "pos": 883,
+    "latency_ms": 29.3352
+   },
+   {
+    "pos": 884,
+    "latency_ms": 30.8242
+   },
+   {
+    "pos": 885,
+    "latency_ms": 28.1972
+   },
+   {
+    "pos": 886,
+    "latency_ms": 29.0888
+   },
+   {
+    "pos": 887,
+    "latency_ms": 28.6406
+   },
+   {
+    "pos": 888,
+    "latency_ms": 27.4991
+   },
+   {
+    "pos": 889,
+    "latency_ms": 27.8945
+   },
+   {
+    "pos": 890,
+    "latency_ms": 27.7679
+   },
+   {
+    "pos": 891,
+    "latency_ms": 28.0209
+   },
+   {
+    "pos": 892,
+    "latency_ms": 27.8757
+   },
+   {
+    "pos": 893,
+    "latency_ms": 28.7992
+   },
+   {
+    "pos": 894,
+    "latency_ms": 31.3581
+   },
+   {
+    "pos": 895,
+    "latency_ms": 27.4645
+   },
+   {
+    "pos": 896,
+    "latency_ms": 27.8508
+   },
+   {
+    "pos": 897,
+    "latency_ms": 28.132
+   },
+   {
+    "pos": 898,
+    "latency_ms": 28.5285
+   },
+   {
+    "pos": 899,
+    "latency_ms": 28.8281
+   },
+   {
+    "pos": 900,
+    "latency_ms": 28.9997
+   },
+   {
+    "pos": 901,
+    "latency_ms": 30.5349
+   },
+   {
+    "pos": 902,
+    "latency_ms": 28.1346
+   },
+   {
+    "pos": 903,
+    "latency_ms": 28.1659
+   },
+   {
+    "pos": 904,
+    "latency_ms": 29.5055
+   },
+   {
+    "pos": 905,
+    "latency_ms": 30.8829
+   },
+   {
+    "pos": 906,
+    "latency_ms": 32.5711
+   },
+   {
+    "pos": 907,
+    "latency_ms": 32.0632
+   },
+   {
+    "pos": 908,
+    "latency_ms": 46.3791
+   },
+   {
+    "pos": 909,
+    "latency_ms": 30.5186
+   },
+   {
+    "pos": 910,
+    "latency_ms": 31.689
+   },
+   {
+    "pos": 911,
+    "latency_ms": 31.2875
+   },
+   {
+    "pos": 912,
+    "latency_ms": 31.5393
+   },
+   {
+    "pos": 913,
+    "latency_ms": 32.9886
+   },
+   {
+    "pos": 914,
+    "latency_ms": 30.9632
+   },
+   {
+    "pos": 915,
+    "latency_ms": 32.6014
+   },
+   {
+    "pos": 916,
+    "latency_ms": 31.2466
+   },
+   {
+    "pos": 917,
+    "latency_ms": 29.2736
+   },
+   {
+    "pos": 918,
+    "latency_ms": 28.8382
+   },
+   {
+    "pos": 919,
+    "latency_ms": 28.7221
+   },
+   {
+    "pos": 920,
+    "latency_ms": 30.192
+   },
+   {
+    "pos": 921,
+    "latency_ms": 32.3949
+   },
+   {
+    "pos": 922,
+    "latency_ms": 30.1199
+   },
+   {
+    "pos": 923,
+    "latency_ms": 30.6736
+   },
+   {
+    "pos": 924,
+    "latency_ms": 31.3747
+   },
+   {
+    "pos": 925,
+    "latency_ms": 30.2921
+   },
+   {
+    "pos": 926,
+    "latency_ms": 29.7411
+   },
+   {
+    "pos": 927,
+    "latency_ms": 30.6306
+   },
+   {
+    "pos": 928,
+    "latency_ms": 31.2056
+   },
+   {
+    "pos": 929,
+    "latency_ms": 28.3244
+   },
+   {
+    "pos": 930,
+    "latency_ms": 28.4157
+   },
+   {
+    "pos": 931,
+    "latency_ms": 29.8182
+   },
+   {
+    "pos": 932,
+    "latency_ms": 27.8541
+   },
+   {
+    "pos": 933,
+    "latency_ms": 28.253
+   },
+   {
+    "pos": 934,
+    "latency_ms": 27.6059
+   },
+   {
+    "pos": 935,
+    "latency_ms": 29.0532
+   },
+   {
+    "pos": 936,
+    "latency_ms": 28.2861
+   },
+   {
+    "pos": 937,
+    "latency_ms": 28.6434
+   },
+   {
+    "pos": 938,
+    "latency_ms": 28.0372
+   },
+   {
+    "pos": 939,
+    "latency_ms": 28.4641
+   },
+   {
+    "pos": 940,
+    "latency_ms": 28.7132
+   },
+   {
+    "pos": 941,
+    "latency_ms": 28.7749
+   },
+   {
+    "pos": 942,
+    "latency_ms": 27.9141
+   },
+   {
+    "pos": 943,
+    "latency_ms": 28.1253
+   },
+   {
+    "pos": 944,
+    "latency_ms": 28.2133
+   },
+   {
+    "pos": 945,
+    "latency_ms": 29.0895
+   },
+   {
+    "pos": 946,
+    "latency_ms": 28.2521
+   },
+   {
+    "pos": 947,
+    "latency_ms": 28.8929
+   },
+   {
+    "pos": 948,
+    "latency_ms": 28.6569
+   },
+   {
+    "pos": 949,
+    "latency_ms": 32.1624
+   },
+   {
+    "pos": 950,
+    "latency_ms": 31.3381
+   },
+   {
+    "pos": 951,
+    "latency_ms": 30.9555
+   },
+   {
+    "pos": 952,
+    "latency_ms": 33.6206
+   },
+   {
+    "pos": 953,
+    "latency_ms": 30.4161
+   },
+   {
+    "pos": 954,
+    "latency_ms": 29.5953
+   },
+   {
+    "pos": 955,
+    "latency_ms": 29.4518
+   },
+   {
+    "pos": 956,
+    "latency_ms": 28.488
+   },
+   {
+    "pos": 957,
+    "latency_ms": 28.7558
+   },
+   {
+    "pos": 958,
+    "latency_ms": 31.804
+   },
+   {
+    "pos": 959,
+    "latency_ms": 28.4
+   },
+   {
+    "pos": 960,
+    "latency_ms": 28.6198
+   },
+   {
+    "pos": 961,
+    "latency_ms": 29.4094
+   },
+   {
+    "pos": 962,
+    "latency_ms": 28.9486
+   },
+   {
+    "pos": 963,
+    "latency_ms": 29.1256
+   },
+   {
+    "pos": 964,
+    "latency_ms": 28.9358
+   },
+   {
+    "pos": 965,
+    "latency_ms": 28.7249
+   },
+   {
+    "pos": 966,
+    "latency_ms": 28.7128
+   },
+   {
+    "pos": 967,
+    "latency_ms": 28.9794
+   },
+   {
+    "pos": 968,
+    "latency_ms": 29.1242
+   },
+   {
+    "pos": 969,
+    "latency_ms": 28.9316
+   },
+   {
+    "pos": 970,
+    "latency_ms": 28.9298
+   },
+   {
+    "pos": 971,
+    "latency_ms": 30.1253
+   },
+   {
+    "pos": 972,
+    "latency_ms": 32.8834
+   },
+   {
+    "pos": 973,
+    "latency_ms": 32.6916
+   },
+   {
+    "pos": 974,
+    "latency_ms": 30.7079
+   },
+   {
+    "pos": 975,
+    "latency_ms": 28.8907
+   },
+   {
+    "pos": 976,
+    "latency_ms": 29.3597
+   },
+   {
+    "pos": 977,
+    "latency_ms": 32.1494
+   },
+   {
+    "pos": 978,
+    "latency_ms": 32.3713
+   },
+   {
+    "pos": 979,
+    "latency_ms": 33.1851
+   },
+   {
+    "pos": 980,
+    "latency_ms": 29.0016
+   },
+   {
+    "pos": 981,
+    "latency_ms": 28.2875
+   },
+   {
+    "pos": 982,
+    "latency_ms": 29.0974
+   },
+   {
+    "pos": 983,
+    "latency_ms": 28.906
+   },
+   {
+    "pos": 984,
+    "latency_ms": 29.0467
+   },
+   {
+    "pos": 985,
+    "latency_ms": 29.4257
+   },
+   {
+    "pos": 986,
+    "latency_ms": 29.2931
+   },
+   {
+    "pos": 987,
+    "latency_ms": 29.0498
+   },
+   {
+    "pos": 988,
+    "latency_ms": 29.6974
+   },
+   {
+    "pos": 989,
+    "latency_ms": 30.3602
+   },
+   {
+    "pos": 990,
+    "latency_ms": 29.3899
+   },
+   {
+    "pos": 991,
+    "latency_ms": 29.6834
+   },
+   {
+    "pos": 992,
+    "latency_ms": 29.2455
+   },
+   {
+    "pos": 993,
+    "latency_ms": 29.2331
+   },
+   {
+    "pos": 994,
+    "latency_ms": 30.1254
+   },
+   {
+    "pos": 995,
+    "latency_ms": 29.5133
+   },
+   {
+    "pos": 996,
+    "latency_ms": 30.6044
+   },
+   {
+    "pos": 997,
+    "latency_ms": 30.7201
+   },
+   {
+    "pos": 998,
+    "latency_ms": 30.2493
+   },
+   {
+    "pos": 999,
+    "latency_ms": 30.1039
+   },
+   {
+    "pos": 1000,
+    "latency_ms": 29.303
+   },
+   {
+    "pos": 1001,
+    "latency_ms": 29.5583
+   },
+   {
+    "pos": 1002,
+    "latency_ms": 29.331
+   },
+   {
+    "pos": 1003,
+    "latency_ms": 30.2177
+   },
+   {
+    "pos": 1004,
+    "latency_ms": 30.535
+   },
+   {
+    "pos": 1005,
+    "latency_ms": 30.1639
+   },
+   {
+    "pos": 1006,
+    "latency_ms": 29.8086
+   },
+   {
+    "pos": 1007,
+    "latency_ms": 29.2048
+   },
+   {
+    "pos": 1008,
+    "latency_ms": 30.8372
+   },
+   {
+    "pos": 1009,
+    "latency_ms": 29.8171
+   },
+   {
+    "pos": 1010,
+    "latency_ms": 30.0584
+   },
+   {
+    "pos": 1011,
+    "latency_ms": 29.9764
+   },
+   {
+    "pos": 1012,
+    "latency_ms": 30.1732
+   },
+   {
+    "pos": 1013,
+    "latency_ms": 30.2293
+   },
+   {
+    "pos": 1014,
+    "latency_ms": 29.9513
+   },
+   {
+    "pos": 1015,
+    "latency_ms": 30.0013
+   },
+   {
+    "pos": 1016,
+    "latency_ms": 30.2773
+   },
+   {
+    "pos": 1017,
+    "latency_ms": 29.634
+   },
+   {
+    "pos": 1018,
+    "latency_ms": 30.1362
+   },
+   {
+    "pos": 1019,
+    "latency_ms": 33.4077
+   },
+   {
+    "pos": 1020,
+    "latency_ms": 30.1928
+   },
+   {
+    "pos": 1021,
+    "latency_ms": 29.9987
+   },
+   {
+    "pos": 1022,
+    "latency_ms": 30.1097
+   },
+   {
+    "pos": 1023,
+    "latency_ms": 31.2921
+   }
+  ],
+  "prof_sum": {
+   "norm": {
+    "ms": 183.651,
+    "calls": 12288
+   },
+   "qkv_proj": {
+    "ms": 1955.071,
+    "calls": 12288
+   },
+   "attention": {
+    "ms": 10084.411,
+    "calls": 12288
+   },
+   "out_proj": {
+    "ms": 949.963,
+    "calls": 12288
+   },
+   "ffn": {
+    "ms": 6896.904,
+    "calls": 12288
+   },
+   "classifier": {
+    "ms": 2103.01,
+    "calls": 1024
+   }
+  },
+  "steps": 1024,
+  "decode_tokens": 1020,
+  "early_ms": 12.794,
+  "late_ms": 30.038
+ },
+ "e2_modules": [
+  {
+   "module": "norm",
+   "total_ms": 183.65,
+   "calls": 12288,
+   "ms_per_token": 0.1792,
+   "share_pct": 0.83
+  },
+  {
+   "module": "qkv_proj",
+   "total_ms": 1955.07,
+   "calls": 12288,
+   "ms_per_token": 1.9074,
+   "share_pct": 8.82
+  },
+  {
+   "module": "attention",
+   "total_ms": 10084.41,
+   "calls": 12288,
+   "ms_per_token": 9.8384,
+   "share_pct": 45.48
+  },
+  {
+   "module": "out_proj",
+   "total_ms": 949.96,
+   "calls": 12288,
+   "ms_per_token": 0.9268,
+   "share_pct": 4.28
+  },
+  {
+   "module": "ffn",
+   "total_ms": 6896.9,
+   "calls": 12288,
+   "ms_per_token": 6.7287,
+   "share_pct": 31.1
+  },
+  {
+   "module": "classifier",
+   "total_ms": 2103.01,
+   "calls": 1024,
+   "ms_per_token": 2.0517,
+   "share_pct": 9.48
+  }
+ ],
+ "e3": [
+  {
+   "prompt_target_tokens": 8,
+   "prompt_tokens": 28,
+   "prefill_steps": 27,
+   "ttft_ms": 352.0,
+   "prompt_ms_per_token": 13.038,
+   "prompt_tok_s": 76.7,
+   "decode_ms_avg": 12.464
+  },
+  {
+   "prompt_target_tokens": 32,
+   "prompt_tokens": 82,
+   "prefill_steps": 81,
+   "ttft_ms": 1026.9,
+   "prompt_ms_per_token": 12.678,
+   "prompt_tok_s": 78.88,
+   "decode_ms_avg": 13.245
+  },
+  {
+   "prompt_target_tokens": 64,
+   "prompt_tokens": 163,
+   "prefill_steps": 162,
+   "ttft_ms": 2180.1,
+   "prompt_ms_per_token": 13.457,
+   "prompt_tok_s": 74.31,
+   "decode_ms_avg": 14.672
+  },
+  {
+   "prompt_target_tokens": 128,
+   "prompt_tokens": 298,
+   "prefill_steps": 297,
+   "ttft_ms": 4562.8,
+   "prompt_ms_per_token": 15.363,
+   "prompt_tok_s": 65.09,
+   "decode_ms_avg": 18.011
+  },
+  {
+   "prompt_target_tokens": 256,
+   "prompt_tokens": 595,
+   "prefill_steps": 594,
+   "ttft_ms": 10278.7,
+   "prompt_ms_per_token": 17.304,
+   "prompt_tok_s": 57.79,
+   "decode_ms_avg": 27.114
+  }
+ ],
+ "e4": [
+  {
+   "setting": "t0.6_topk0_topp0.9",
+   "tok_s": 63.27,
+   "decode_ms_avg": 14.412,
+   "generated": 156,
+   "distinct_word_ratio": 0.721,
+   "text": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big tree with lots of shade underneath. She went to sit under the tree and rest. Suddenly, she heard a voice. \"Hello there, little one,\" said a wise old owl. \"What brings you here?\" \"I'm just resting in the shade,\" replied Lily. \"That's very wise of you,\" said the owl. \"I have a gift for you. Close your eyes and make a wish.\" Lily closed her eyes and made a wish. When she opened her eyes, she saw a beautiful butterfly flying around her. She was so"
+  },
+  {
+   "setting": "t0.6_topk40_topp0.9",
+   "tok_s": 69.04,
+   "decode_ms_avg": 13.121,
+   "generated": 156,
+   "distinct_word_ratio": 0.721,
+   "text": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big tree with lots of shade underneath. She went to sit under the tree and rest. Suddenly, she heard a voice. \"Hello there, little one,\" said a wise old owl. \"What brings you here?\" \"I'm just resting in the shade,\" replied Lily. \"That's very wise of you,\" said the owl. \"I have a gift for you. Close your eyes and make a wish.\" Lily closed her eyes and made a wish. When she opened her eyes, she saw a beautiful butterfly flying around her. She was so"
+  },
+  {
+   "setting": "t0.6_topk40_topp1.0",
+   "tok_s": 69.74,
+   "decode_ms_avg": 12.992,
+   "generated": 156,
+   "distinct_word_ratio": 0.639,
+   "text": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sun, but one day it started to rain. Lily didn't like the rain because it made her clothes wet and her hair messy.  Suddenly, a big storm came and the wind blew very hard. Lily saw a big tornado in the distance and got scared. She ran inside her house and closed the door.  After the storm passed, Lily went back outside to play. She saw a puddle and jumped in it, making a big splash. Her clothes were wet, but she didn't care because she was having so much fun. From that day on, Lily loved the rain because it"
+  },
+  {
+   "setting": "t0.6_topk0_topp1.0",
+   "tok_s": 70.82,
+   "decode_ms_avg": 12.8,
+   "generated": 156,
+   "distinct_word_ratio": 0.645,
+   "text": "Once upon a time, there was a little girl named Lily. She loved to play with her toys, especially her dolls. One day, Lily's mom asked her to clean up her room. Lily didn't want to, but she knew she had to. She started to put her toys away, but she was not careful and accidentally knocked over a vase. The vase fell and broke into many pieces. Lily's mom came into the room and saw what happened. She was not angry, but she asked Lily to be more careful. Lily felt sad and wanted to make it up to her mom. She decided to make her mom a special card. She got some paper and crayons and started to draw."
+  },
+  {
+   "setting": "t0.8_topk0_topp0.9",
+   "tok_s": 71.24,
+   "decode_ms_avg": 12.697,
+   "generated": 156,
+   "distinct_word_ratio": 0.658,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the woods. One day, he found a big log on the ground. He was so happy to find it because he loved to climb on logs. As Timmy was playing, he saw a little bird sitting on a branch. The bird looked sad and Timmy asked, \"Why are you sad?\" The bird replied, \"I lost my nest and I don't know where to go.\" Timmy said, \"Don't worry, I'll help you find a new home.\" Timmy looked around and saw a tree with a hole in it. He said, \"You can live in this tree, it's safe and warm.\" The bird was so"
+  },
+  {
+   "setting": "t0.8_topk40_topp0.9",
+   "tok_s": 70.26,
+   "decode_ms_avg": 12.86,
+   "generated": 156,
+   "distinct_word_ratio": 0.658,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the woods. One day, he found a big log on the ground. He was so happy to find it because he loved to climb on logs. As Timmy was playing, he saw a little bird sitting on a branch. The bird looked sad and Timmy asked, \"Why are you sad?\" The bird replied, \"I lost my nest and I don't know where to go.\" Timmy said, \"Don't worry, I'll help you find a new home.\" Timmy looked around and saw a tree with a hole in it. He said, \"You can live in this tree, it's safe and warm.\" The bird was so"
+  },
+  {
+   "setting": "t0.8_topk40_topp1.0",
+   "tok_s": 70.35,
+   "decode_ms_avg": 12.887,
+   "generated": 156,
+   "distinct_word_ratio": 0.714,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the jungle. One day, he saw a big leopard. The leopard was very scary, but Timmy wasn't afraid.  \"Hello, Mr. Leopard,\" said Timmy.  \"Hello, little boy,\" said the leopard.  Timmy asked the leopard, \"Do you want to play with me?\"  The leopard said, \"Yes, but I have to be careful. I might hurt you.\"  Timmy said, \"That's okay. I'm an honest boy. We can play together and have fun.\"  So, Timmy and the le"
+  },
+  {
+   "setting": "t0.8_topk0_topp1.0",
+   "tok_s": 70.86,
+   "decode_ms_avg": 12.774,
+   "generated": 156,
+   "distinct_word_ratio": 0.739,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to play outside in the yard. One day, he found a big bucket that was very deep.  Timmy's mom came outside and saw him playing with the bucket. She said, \"Timmy, that bucket is too big for you. You need a smaller one.\"  Timmy looked up at his mom and said, \"But I like this bucket. It's my favorite.\"  His mom smiled and said, \"Okay, but be careful not to get hurt. And remember, if you ever get tired, you can rest on the porch and watch the birds.\"  Timmy nodded and continued to play with his bucket, feeling happy and content"
+  },
+  {
+   "setting": "t1.0_topk0_topp0.9",
+   "tok_s": 71.73,
+   "decode_ms_avg": 12.591,
+   "generated": 149,
+   "distinct_word_ratio": 0.711,
+   "text": "Once upon a time, there was a big family. They lived in a house with a garden. One day, the mom asked the dad to pour some milk in a cup. But the dad was frustrated because he spilled the milk all over the floor.  The little girl in the family saw her dad and said, \"Don't be sad, daddy. We can help you clean it up.\" So, they all worked together to clean up the milk.  After they finished, the mom said, \"Good job, everyone! You are a big help.\" The family hugged each other and felt happy. They knew that even though accidents happen, they can always work together to fix them."
+  },
+  {
+   "setting": "t1.0_topk40_topp0.9",
+   "tok_s": 69.04,
+   "decode_ms_avg": 13.106,
+   "generated": 156,
+   "distinct_word_ratio": 0.568,
+   "text": "Once upon a time, there was a little boy named Timmy. Timmy had a toy car that he loved to play with. One day, Timmy was playing with his toy car and he accidentally broke it. Timmy felt sad and didn't know what to do. Suddenly, Timmy heard a loud noise outside. He went to the window and saw that there was an emergency. Timmy saw an ambulance with flashing lights and a loud siren. Timmy felt scared and wanted to go outside to see what was happening. When Timmy went outside, he saw that there was a deaf man who was okay. The ambulance took the man to the hospital. Timmy felt happy that the man was"
+  },
+  {
+   "setting": "t1.0_topk40_topp1.0",
+   "tok_s": 69.8,
+   "decode_ms_avg": 12.967,
+   "generated": 156,
+   "distinct_word_ratio": 0.684,
+   "text": "Once upon a time, there was a big and strong bear. He loved to wear his favorite pants every day. One day, he went for a walk in the forest and met a little rabbit. The rabbit said, \"Hi bear, your pants look nice!\" The bear smiled and said, \"Thank you, little friend!\" As they walked together, they saw a tree that had fallen down. The bear said, \"I wish I could move this tree, but it's too big for me.\" The little rabbit had an idea and said, \"I know a way we can move it!\" The bear asked, \"How?\" The little rabbit replied, \"We can squeeze it together!\" So, the bear and the little rabbit"
+  },
+  {
+   "setting": "t1.0_topk0_topp1.0",
+   "tok_s": 71.32,
+   "decode_ms_avg": 12.658,
+   "generated": 140,
+   "distinct_word_ratio": 0.596,
+   "text": "Once upon a time, there was a big, bad wolf. He was very jealous of the other wolves because they had more friends than him. One day, the wolf saw a letter in the mailbox. He wanted to mail a letter to someone, but he didn't know how to do it. So, he asked a little girl to help him. The girl was happy to help the wolf and they went to the mailbox together. The wolf put his letter in the mailbox and felt very happy. He realized that having friends was more important than having lots of friends. From that day on, the wolf was no longer jealous of the other wolves."
+  }
+ ],
+ "e5": [
+  {
+   "build": "-O0",
+   "exe": "run_o0.exe",
+   "steps": 32,
+   "tok_s_median": 6.3,
+   "tok_s_runs": "6.3|6.3",
+   "speedup_vs_O2": 0.13
+  },
+  {
+   "build": "-O2",
+   "exe": "run_o2.exe",
+   "steps": 128,
+   "tok_s_median": 48.09,
+   "tok_s_runs": "47.7|48.1|49.1",
+   "speedup_vs_O2": 1.0
+  },
+  {
+   "build": "-O3",
+   "exe": "run_o3.exe",
+   "steps": 128,
+   "tok_s_median": 44.81,
+   "tok_s_runs": "44.8|44.1|47.2",
+   "speedup_vs_O2": 0.93
+  },
+  {
+   "build": "-O3 -march=native",
+   "exe": "run_o3_march=native.exe",
+   "steps": 128,
+   "tok_s_median": 74.14,
+   "tok_s_runs": "74.0|74.1|76.7",
+   "speedup_vs_O2": 1.54
+  }
+ ],
+ "e6": [
+  {
+   "metric": "act_quant",
+   "max_abs_err": "0.00333515",
+   "mean_abs_err": "0.00163565",
+   "max_rel": "0.00392927"
+  },
+  {
+   "metric": "matmul_int8_vs_fp64",
+   "dim": "768",
+   "max_abs_diff": "5.52738e-07",
+   "mean_rel": "3.38944e-07",
+   "max_rel": "6.38363e-05",
+   "ref_abs_max": "3.21495"
+  }
+ ],
+ "e7_audit": [
+  "AUDIT,config,dim=768,hidden_dim=2048,n_layers=12,n_heads=12,n_kv_heads=12,head_size=64,kv_dim=768,vocab_size=32000,seq_len=1024,group_size=64",
+  "AUDIT,file,bytes=116432128,header_bytes=256,mmap_align64=0",
+  "AUDIT,tensor,wq,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=26188800,q_align64=0,s_align64=0",
+  "AUDIT,tensor,wk,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=33709056,q_align64=0,s_align64=0",
+  "AUDIT,tensor,wv,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=41229312,q_align64=0,s_align64=0",
+  "AUDIT,tensor,wo,elems=7077888,q_bytes=7077888,s_bytes=442368,file_off=48749568,q_align64=0,s_align64=0",
+  "AUDIT,tensor,w1,elems=18874368,q_bytes=18874368,s_bytes=1179648,file_off=56269824,q_align64=0,s_align64=0",
+  "AUDIT,tensor,w2,elems=18874368,q_bytes=18874368,s_bytes=1179648,file_off=76323840,q_align64=0,s_align64=0",
+  "AUDIT,tensor,w3,elems=18874368,q_bytes=18874368,s_bytes=1179648,file_off=96377856,q_align64=0,s_align64=0",
+  "AUDIT,tensor,tok_emb,elems=24576000,q_bytes=24576000,s_bytes=1536000,file_off=76800,q_align64=0,s_align64=0",
+  "AUDIT,tensor,rmsnorm_fp32,bytes=76800,ptr_align64=0",
+  "AUDIT,weights_mapped_bytes=116431872,weights_mapped_mb=111.04",
+  "AUDIT,kv_cache,layers=12,seq_len=1024,kv_dim=768,bytes=75497472,mb=72.00",
+  "AUDIT,dequant_token_embedding,bytes=98304000,mb=93.75",
+  "AUDIT,activation_buffers_upper_bound,bytes=211888",
+  "AUDIT,runtime_heap_bytes=174013360,runtime_heap_mb=165.95"
+ ],
+ "e7": {
+  "peak_mb_short": 211.6,
+  "peak_mb_long": 228.6,
+  "tok_s_long": 72.11,
+  "wall_s_long": 3.5
+ },
+ "e8": [
+  {
+   "metric": "read_bandwidth",
+   "mb": "116",
+   "reps": "10",
+   "best_s": "0.0048",
+   "gb_per_s": "23.48"
+  },
+  {
+   "metric": "read_bandwidth",
+   "mb": "512",
+   "reps": "5",
+   "best_s": "0.0286",
+   "gb_per_s": "17.50"
+  },
+  {
+   "metric": "read_bandwidth",
+   "mb": "1024",
+   "reps": "3",
+   "best_s": "0.0561",
+   "gb_per_s": "17.81"
+  }
+ ],
+ "meta": {
+  "cpu": 0,
+  "tag": "",
+  "total_s": 142.8,
+  "time": "2026-11-28 19:06:44",
+  "python": "3.12.10"
+ }
+}

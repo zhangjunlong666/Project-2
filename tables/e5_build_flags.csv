@@ -1,0 +1,5 @@
+﻿build,exe,steps,tok_s_median,tok_s_runs,speedup_vs_O2
+-O0,run_o0.exe,32,6.3,6.3|6.3,0.13
+-O2,run_o2.exe,128,48.09,47.7|48.1|49.1,1.0
+-O3,run_o3.exe,128,44.81,44.8|44.1|47.2,0.93
+-O3 -march=native,run_o3_march=native.exe,128,74.14,74.0|74.1|76.7,1.54

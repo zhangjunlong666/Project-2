@@ -1,0 +1,43 @@
+@echo off
+rem ============================================================
+rem  编译推理框架与基准工具。在 code\ 目录下双击或执行本脚本，
+rem  可执行文件输出到上一级目录的 build\。
+rem  依赖：MinGW-w64 gcc 在 PATH 中。
+rem    run.exe        : 默认构建（-O3 -march=native）
+rem    run_prof.exe   : -DPROFILE，逐模块、逐 token 计时
+rem    run_verify.exe : -DVERIFY，int8 量化数值校验
+rem    run_o0/o2/o3   : 编译选项对比用的三个版本
+rem    bwtest.exe     : 单线程读带宽微基准
+rem ============================================================
+setlocal
+pushd "%~dp0"
+if not exist "..\build" mkdir "..\build"
+
+echo [1/6] run.exe            (-O3 -march=native)
+gcc -O3 -march=native -o ..\build\run.exe run.c win.c -lm || goto :fail
+
+echo [2/6] run_prof.exe       (-DPROFILE)
+gcc -O3 -march=native -DPROFILE -o ..\build\run_prof.exe run.c win.c -lm || goto :fail
+
+echo [3/6] run_verify.exe     (-DVERIFY)
+gcc -O3 -march=native -DVERIFY -o ..\build\run_verify.exe run.c win.c -lm || goto :fail
+
+echo [4/6] run_o0 / run_o2 / run_o3.exe
+gcc -O0 -o ..\build\run_o0.exe run.c win.c -lm || goto :fail
+gcc -O2 -o ..\build\run_o2.exe run.c win.c -lm || goto :fail
+gcc -O3 -o ..\build\run_o3.exe run.c win.c -lm || goto :fail
+
+echo [5/6] bwtest.exe
+gcc -O3 -march=native -o ..\build\bwtest.exe ..\bench\bwtest.c || goto :fail
+
+echo [6/6] done.
+popd
+echo.
+echo 可执行文件在 ..\build 目录下。
+exit /b 0
+
+:fail
+popd
+echo.
+echo 编译失败：请确认 gcc（MinGW-w64）已加入 PATH。
+exit /b 1
