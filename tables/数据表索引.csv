@@ -5,6 +5,7 @@ e1b_sampling_samples.csv,5 组采样设置下的生成文本,表 2 / 3.1 节
 e2_latency_vs_pos.csv,1020 次解码的单 token 延迟（按位置）,图 1 / 4.3 节
 e2b_module_breakdown.csv,六个模块的累计耗时与占比,图 2、表 6 / 4.4 节
 e3_ttft.csv,5 种 prompt 长度的首 token 延迟与每 token 耗时,图 3、表 7 / 4.5 节
+e3b_ttft_check.csv,TTFT 口径的独立核对（PROF 累计 vs 进程墙钟）,4.5 节
 e4_sampling.csv,12 组采样参数下的吞吐、延迟与用词多样性,表 8 / 4.6 节
 e5_build_flags.csv,四种编译选项的吞吐与加速比,图 4、表 9 / 4.7 节
 e6_quant_verify.csv,激活量化误差与矩阵乘一致性校验,表 3 / 3.2 节

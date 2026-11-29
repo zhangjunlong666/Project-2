@@ -138,6 +138,7 @@ python bench\make_figures.py
 - **内存口径**：表中“峰值工作集”来自 Windows 的 `PeakWorkingSetSize`；
   理论分解（权重映射 + 反量化词表 + KV Cache + 激活）合计约 277 MiB，
   实测偏低是因为 mmap 的权重页会被回收、KV Cache 未写入的位置也不占页。
+- **TTFT 的口径**：`tables/e3_ttft.csv` 里的首 token 延迟是 prompt 逐 token 前向的累计时间（未做批量 prefill），595 token 时约 10 s；`tables/e3b_ttft_check.csv` 记录了与进程墙钟的独立核对，两者之比 0.994。
 - **量化误差**：校验只做到算子级——激活量化的误差，以及 int8 累加与 fp64 参考点积的一致性。
   端到端生成质量（困惑度、logits 距离）留到扩展阶段。
 - **未包含的内容**：`code/modelq.bin` 未入库，111 MiB 超过 GitHub 单文件 100 MiB 的限制，

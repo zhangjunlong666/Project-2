@@ -1,0 +1,9 @@
+项目,数值,说明
+prompt_tokens,595,复核用的 prompt 长度（与 E3 的 256 目标长度一致）
+prof_sum_s,36.10,同一轮内所有 token 的 PROF 计时之和
+wall_minus_startup_s,36.31,进程墙钟扣掉 0.24 s 的模型加载时间
+ratio,0.994,两者之比；接近 1 说明既无重复计数也无漏计
+baseline_tok_s_same_session,50.6,复核时的 192 步贪心解码吞吐（记录会话为 75.0）
+ttft_recorded_s,10.28,E3 记录的 TTFT（在 75 tok/s 状态下测得）
+prefill_ms_per_token_recorded,17.30,记录状态下 prompt 的每 token 耗时
+weight_bytes_per_token,116432128,每处理一个 prompt token 都要完整读一遍的权重字节
