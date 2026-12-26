@@ -61,7 +61,7 @@ int8 分组量化权重、mmap 零拷贝映射、KV Cache 自回归逐 token 解
 | `tables/` | 全部实验原始数据（CSV / JSON / 审计文本）与数据表索引 | 19 |
 | `figures/` | 中期 4 张图 + 最终 3 张图 | 7 |
 | `report/` | 中期报告（DOCX）、最终技术报告（DOCX + PDF） | 3 |
-| `slides/` | 最终汇报（PPTX + PDF，15 页） | 2 |
+| `slides/` | 最终汇报（PPTX + PDF，17 页，Mck 风格） | 2 |
 | `docs/` | 任务书、中期检查表、成果清单、验收操作说明（各含 PDF） | 6 |
 | `checks/` | 批量/逐 token 路径的 logits 核验输出 | 1 |
 
@@ -78,7 +78,7 @@ int8 分组量化权重、mmap 零拷贝映射、KV Cache 自回归逐 token 解
   （线程伸缩、批量 prefill、内存）。
 - **report/**：`最终技术报告_张俊龙.docx` 共 12 页，含中期回顾、优化方法综述、实现、实验与总结；
   中期报告为 15 页，已一并保留。
-- **slides/**：15 页 16:9 汇报，含结果表与三张新图。
+- **slides/**：17 页 16:9 汇报，封面、目录、三张章节页与正文统一版式；统计图与表格为原生对象，可直接改数据。生成脚本使用 Mck-ppt-design-skill（python-pptx）。
 - **docs/**：任务书（含已填写的中期检查表）、独立版中期检查表、成果清单、验收操作说明。
 - **checks/**：`verify_final.txt` 是 `-T 1` 的原始输出，1—8 个 token 两条路径 logits 最大绝对误差均为 0。
 
